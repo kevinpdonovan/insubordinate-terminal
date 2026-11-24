@@ -41,6 +41,28 @@ Last updated: 12 Oct 2026 (after the 2026-W42 run, the first with alerts and the
    dead key announces itself. Keys are set at creation and cannot be extended afterwards; the Console
    emails the creator 7 days before expiry for keys with a lifetime of 14 days or more.
 
+3b. **Google Alerts spent six weeks in Spam** — fixed 24 Nov 2026, recorded because the signature
+   was so quiet. Alerts contributed 56 items in W42 and **zero in W43 through W48**. Gmail had
+   classified all 52 daily alerts as spam, and `harvest_email` reads `INBOX` only, so it searched,
+   found nothing, and reported success. Fifty-two near-identical automated mails a day that nobody
+   opens is a textbook spam profile; it took about a week to catch on, which is why the one working
+   week was the first one.
+
+   **The diagnostic signature to remember:** `ok: True, count: 0, note: ''`. Any exception, a failed
+   login included, sets `ok: False` with the error text, so an empty note with a zero count means
+   IMAP connected and genuinely matched nothing — look at where the mail is going, not at the
+   credentials. Fixed with a Gmail filter on `from:googlealerts-noreply@google.com` set to "never
+   send to spam", plus restoring the spammed messages. Spam is purged after 30 days, so alerts
+   before about 25 Oct are gone.
+
+   **Still open:** the newest alert mail is dated 20 Nov, with nothing in the four days since, while
+   all 52 alerts remain configured and active. The filter fixes visibility; it does not explain a
+   gap in delivery. Check after the next harvest whether new alert mail is arriving at all.
+
+   **Worth building:** health records carry `fail_streak` but nothing tracks a *zero-count* streak.
+   A source that returns 0 week after week while reporting success is exactly what hid this. Warn
+   when any source reports zero for three consecutive runs.
+
 ## Worth improving
 
 5. **Zenodo items show as "Zenodo (CERN European Organization for Nuclear Research)"**, which reads

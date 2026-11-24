@@ -59,7 +59,9 @@ Write for a researcher, not a developer: explain changes and their trade-offs in
   the ERC proposal, 5 covering sources that block GitHub's servers). They are listed with their settings in `docs/google-alerts.md`, which is the
   source of truth; the README points there rather than repeating the table. `IMAP_USER` / `IMAP_PASSWORD` were set by Kevin on 6 Oct, so the first
   harvest that reads them is Monday 12 Oct; check the Google Alerts row in `data/health.json`. The email source reads `INBOX` only,
-  so do not add a Gmail filter that archives the alerts or skips the inbox.
+  so do not add a Gmail filter that archives the alerts or skips the inbox. A filter pinning
+  `from:googlealerts-noreply@google.com` to "never send to spam" is required and was added on
+  24 Nov after Gmail quietly spam-filed every alert for six weeks (`docs/backlog.md` item 3b).
 
 ## Scheduling reality, and the October GDELT incident
 
