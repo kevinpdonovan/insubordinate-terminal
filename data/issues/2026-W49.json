@@ -1,0 +1,1296 @@
+{
+ "week": "2026-W49",
+ "published_at": "2026-12-01T13:21:51",
+ "items": [
+  {
+   "id": "6ceb99e696",
+   "section": "research",
+   "title": "Green Industrialization in the Global South: Between Financial Subordination and Turbulent Geopolitics",
+   "url": "https://doi.org/10.1111/dech.70099",
+   "doi": "10.1111/dech.70099",
+   "source": "Development and Change",
+   "venue": "Development and Change",
+   "authors": [
+    "Ilias Alami"
+   ],
+   "date": "2026-11-25",
+   "origin": "openalex:query:financial subordination",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7240062573",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S137192870",
+   "venue_type": "journal",
+   "publisher": "Wiley",
+   "watched": true,
+   "quality_signals": {
+    "score": 6,
+    "labels": [
+     "watched journal",
+     "watched author",
+     "Wiley",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 13,
+    "places": [],
+    "themes": [
+     "subordination",
+     "development_finance"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "subordination",
+     "development_finance"
+    ],
+    "places": [],
+    "note": "Directly addresses financial subordination's constraints on green financing in Global South; core to project's subordination question.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "33f02d5202",
+   "section": "research",
+   "title": "Alternative Payment Systems in BRICS Nations: Financial Sovereignty, De-dollarization, and the Reconfiguration of Global Financial Governance",
+   "url": "https://doi.org/10.1177/09735984261505391",
+   "doi": "10.1177/09735984261505391",
+   "source": "Jadavpur Journal of International Relations",
+   "venue": "Jadavpur Journal of International Relations",
+   "authors": [
+    "Sailen Das"
+   ],
+   "date": "2026-11-25",
+   "origin": "openalex:query:financial center Global South",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7239891199",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S2764379729",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "watched": null,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 7,
+    "places": [],
+    "themes": [
+     "digital",
+     "subordination",
+     "networks"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "networks",
+     "subordination"
+    ],
+    "places": [
+     "sao_paulo",
+     "johannesburg",
+     "mumbai",
+     "bangkok",
+     "hcmc"
+    ],
+    "note": "Comparative analysis of BRICS payment systems as de-dollarization devices; directly examines South–South financial sovereignty.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "5c8567679a",
+   "section": "research",
+   "title": "GIFT-IFSC: An Analytical Study of India’s Emerging International Financial Centre",
+   "url": "https://doi.org/10.64388/ire1725665",
+   "doi": "10.64388/ire1725665",
+   "source": "Iconic Research and Engineering Journals",
+   "venue": "Iconic Research and Engineering Journals",
+   "authors": [
+    "Tarun V Koppisetti",
+    "Shija Abhilash -"
+   ],
+   "date": "2026-11-24",
+   "origin": "openalex:query:international financial centre",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7239346415",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S5407000720",
+   "venue_type": "journal",
+   "publisher": "",
+   "watched": null,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 7,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "integration",
+     "regulation"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Direct case-study of emerging IFC in India; examines regulatory framework and fund-management ecosystem.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "d9ad2e5588",
+   "section": "research",
+   "title": "Oil wealth, state power and Islamic finance",
+   "url": "https://doi.org/10.4324/9781003052296-8",
+   "doi": "10.4324/9781003052296-8",
+   "source": "Routledge eBooks",
+   "venue": "Routledge eBooks",
+   "authors": [
+    "Leonardo Pataccini"
+   ],
+   "date": "2026-11-23",
+   "origin": "openalex:query:financial subordination",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7238770250",
+   "year": 2026,
+   "work_type": "book-chapter",
+   "venue_id": "S4306463855",
+   "venue_type": "ebook platform",
+   "publisher": "Routledge",
+   "watched": null,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Routledge",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "subordination",
+     "islamic_finance"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "islamic_finance",
+     "gulf_capital",
+     "state_finance"
+    ],
+    "places": [],
+    "note": "Patrimonial financialization in GCC; relevant to state-led finance model and Islamic instruments but not on case-study centres.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "48d3e88c3a",
+   "section": "research",
+   "title": "Debt Sustainability and Sovereign‐Lending Risk Analysis With Chinese Characteristics",
+   "url": "https://doi.org/10.1111/1758-5899.70250",
+   "doi": "10.1111/1758-5899.70250",
+   "source": "Global Policy",
+   "venue": "Global Policy",
+   "authors": [
+    "Tianyi Wu",
+    "Marina Zucker-Marques"
+   ],
+   "date": "2026-11-23",
+   "origin": "openalex:query:sovereign debt Africa",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7238831952",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S17594912",
+   "venue_type": "journal",
+   "publisher": "Wiley",
+   "watched": null,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Wiley",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "china_finance"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "debt",
+     "china_finance"
+    ],
+    "places": [],
+    "note": "Chinese lending practices and BRI debt frameworks; useful for understanding North–South financial linkages via Belt and Road.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "f0c5963d89",
+   "section": "research",
+   "title": "Nudging Sustainable Investments: The Role of Environmental Concern, Financial Literacy and SEBI Saarthi 2.0 in Green Shares Intention",
+   "url": "https://doi.org/10.3390/jrfm19110912",
+   "doi": "10.3390/jrfm19110912",
+   "source": "Journal of risk and financial management",
+   "venue": "Journal of risk and financial management",
+   "authors": [
+    "Deepti Menon",
+    "Razia Nagina"
+   ],
+   "date": "2026-11-11",
+   "origin": "openalex:query:retail investors emerging markets",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7225809406",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S4210217951",
+   "venue_type": "journal",
+   "publisher": "Multidisciplinary Digital Publishing Institute",
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 6,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "valuation",
+     "professionals"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Green equity investment behaviour in India; retail capital mobilisation but marginal to financial-centre or device politics.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "4a7eb92531",
+   "section": "news",
+   "title": "BMC Eyes Maiden Municipal Bond Issue, Retail Investors Set To Get A Slice Of Mumbai's ...",
+   "url": "https://www.freepressjournal.in/business/bmc-eyes-maiden-municipal-bond-issue-retail-investors-set-to-get-a-slice-of-mumbais-infrastructure-boom",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-27",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "urban"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "urban",
+     "integration"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Duplicate coverage of Mumbai municipal bond instrument and retail investor access to city-level financial device."
+   },
+   "featured": false
+  },
+  {
+   "id": "b565c5f63b",
+   "section": "news",
+   "title": "Dangote's $48bn refinery attracts Johannesburg as JSE eyes secondary listing - Technext",
+   "url": "https://technext24.com/news/dangote-refinery-jse-eyes-a-secondary-listing",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-27",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "professionals",
+     "networks"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "Dangote refinery secondary listing in JSE; Johannesburg's role as capital hub for pan-African industrial investment."
+   },
+   "featured": false
+  },
+  {
+   "id": "8b3e43eb79",
+   "section": "news",
+   "title": "“We're still working very closely with the Dangote Group.” Johannesburg Stock Exchange ...",
+   "url": "https://www.facebook.com/bloombergbusiness/videos/were-still-working-very-closely-with-the-dangote-groupjohannesburg-stock-exchang/997393789631270",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-27",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [],
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "professionals"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "JSE-Dangote Group listing negotiation; institutional strategy for JSE as pan-African financial intermediary."
+   },
+   "featured": false
+  },
+  {
+   "id": "7473fe5515",
+   "section": "news",
+   "title": "The Johannesburg Stock Exchange (JSE), Africa's biggest stock exchange, is working with ...",
+   "url": "https://www.instagram.com/p/DgP1ZDRjYYE",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-27",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "networks"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "JSE pursuing secondary listings; regional financial-centre expansion and cross-border capital mobilization strategy."
+   },
+   "featured": false
+  },
+  {
+   "id": "fc771a22d9",
+   "section": "news",
+   "title": "[Blog] Can Africa's new credit rating agency based in Port-Louis change how the continent is ...",
+   "url": "https://defimedia.info/blog-can-africas-new-credit-rating-agency-based-port-louis-change-how-continent-assessed",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-26",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [
+    "aljazeera.com",
+    "independentpress.cc"
+   ],
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "valuation",
+     "subordination"
+    ],
+    "places": [
+     "port_louis"
+    ],
+    "note": "Port Louis hosts Africa's alternative credit rating agency challenging Northern raters."
+   },
+   "featured": false
+  },
+  {
+   "id": "2f7a713403",
+   "section": "news",
+   "title": "African Union's New Credit Rating Agency Prepares First Assessments - Daily Voice Of Asia",
+   "url": "https://www.dailyvoa.com/business/african-unions-new-credit-rating-agency-prepares-first-assessments",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-26",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [],
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "valuation",
+     "subordination"
+    ],
+    "places": [
+     "port_louis"
+    ],
+    "note": "African Union credit rating agency based Port Louis; device to escape Northern valuation dominance."
+   },
+   "featured": false
+  },
+  {
+   "id": "a2ddae45b0",
+   "section": "news",
+   "title": "Africa has officially launched its own credit rating agency, marking a major step in ... - Facebook",
+   "url": "https://www.facebook.com/africaglobalnews/posts/africa-has-officially-launched-its-own-credit-rating-agency-marking-a-major-step/1772571368201351",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-26",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "valuation",
+     "subordination"
+    ],
+    "places": [
+     "port_louis"
+    ],
+    "note": "Port Louis credit agency launch; institutional challenge to Northern financial subordination."
+   },
+   "featured": false
+  },
+  {
+   "id": "18c9efcb4f",
+   "section": "news",
+   "title": "SACCOs Face Fresh Scrutiny Over Money Laundering as Kenya Seeks Exit from FATF Grey List",
+   "url": "https://businesstoday.co.ke/saccos-face-money-laundering-risks",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-29",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [
+     "regulation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "regulation",
+     "subordination"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "Kenya FATF grey-list risk and regulatory tightening; illustrates international regulatory discipline on Southern financial systems."
+   },
+   "featured": false
+  },
+  {
+   "id": "9ebca5c7e4",
+   "section": "news",
+   "title": "S&P Upgrades South Africa's Local-Currency Credit Rating to Investment Grade - newsnote",
+   "url": "https://newsnote.co.za/sp-upgrades-south-africas-local-currency-credit-rating-to-investment-grade",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-29",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "valuation",
+     "subordination"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "S&P investment-grade upgrade signals reduced risk perception; implications for Johannesburg's international credit hierarchy and market access."
+   },
+   "featured": false
+  },
+  {
+   "id": "a6a73fb87d",
+   "section": "news",
+   "title": "Dangote Refinery In Talks For Johannesburg Secondary Listing - Business - Nairaland",
+   "url": "https://www.nairaland.com/8791090/dangote-refinery-talks-johannesburg-secondary",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-29",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "Dangote refinery Johannesburg listing talks; illustrates JSE's expansion strategy and South–South capital mobilisation."
+   },
+   "featured": false
+  },
+  {
+   "id": "b0fd693b04",
+   "section": "news",
+   "title": "Moody’s raises Vietnam’s credit rating to one notch below investment grade",
+   "url": "https://e.vnexpress.net/news/business/economy/moody-s-raises-vietnam-s-credit-rating-to-one-notch-below-investment-grade-5149915.html",
+   "doi": "",
+   "source": "VnExpress International — Business",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-28",
+   "origin": "rss:VnExpress International — Business",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "hcmc"
+    ],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "valuation",
+     "subordination"
+    ],
+    "places": [
+     "hcmc"
+    ],
+    "note": "Moody's upgrade of Vietnam to Ba1; valuation-device shift signalling reduced financial subordination and improved market access."
+   },
+   "featured": false
+  },
+  {
+   "id": "18d370f645",
+   "section": "grey",
+   "title": "Retail Holding - Visa de l’AMMC sur le prospectus relatif à l’introduction en bourse de Retail Holding",
+   "url": "https://www.ammc.ma/fr/actualites/retail-holding-visa-de-lammc-sur-le-prospectus-relatif-lintroduction-en-bourse-de-retail",
+   "doi": "",
+   "source": "AMMC",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-30",
+   "origin": "page:AMMC (Maroc)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "casablanca"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "casablanca"
+    ],
+    "note": "Casablanca capital-market regulator approval of retail-holding IPO; market integration and listing infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "71e4c3ca3b",
+   "section": "grey",
+   "title": "Senegal’s debt treatment: policy trade-offs and development implications",
+   "url": "https://doi.org/10.55780/jo26014",
+   "doi": "10.55780/jo26014",
+   "source": "OpenAlex",
+   "venue": "",
+   "authors": [
+    "Cheikh Ahmed Diop"
+   ],
+   "date": "2026-11-16",
+   "origin": "openalex:reports:sovereign debt restructuring",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7239355857",
+   "year": 2026,
+   "work_type": "report",
+   "venue_id": "",
+   "venue_type": "",
+   "publisher": "",
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "abidjan"
+    ],
+    "themes": [
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "debt",
+     "subordination",
+     "imf_programmes"
+    ],
+    "places": [],
+    "note": "Senegal debt restructuring and policy trade-offs; illustrates subordination via IMF-shaped debt treatment but case outside project scope."
+   },
+   "featured": false
+  },
+  {
+   "id": "4a048551d5",
+   "section": "grey",
+   "title": "Asia Bond Monitor November 2026",
+   "url": "https://doi.org/10.22617/sgp260547-2",
+   "doi": "10.22617/sgp260547-2",
+   "source": "OpenAlex",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-01",
+   "origin": "openalex:reports:stock exchange",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7240042486",
+   "year": 2026,
+   "work_type": "report",
+   "venue_id": "",
+   "venue_type": "",
+   "publisher": "",
+   "watched": null,
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "centres",
+     "valuation"
+    ],
+    "places": [
+     "bangkok",
+     "hcmc"
+    ],
+    "note": "Local currency bond issuance contraction in East Asia; currency weakness tied to US monetary tightening shows North–South linkages."
+   },
+   "featured": false
+  },
+  {
+   "id": "2c1608df02",
+   "section": "grey",
+   "title": "RBI publishes Payment System Report, June 2026",
+   "url": "https://www.rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=64069",
+   "doi": "",
+   "source": "Reserve Bank of India",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-30",
+   "origin": "page:RBI press releases",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 1,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "RBI payment-system report; infrastructure data but generic coverage without device-focused analysis."
+   },
+   "featured": false
+  },
+  {
+   "id": "ef22e433e5",
+   "section": "grey",
+   "title": "Advancing the future of finance - from foundation to scale",
+   "url": "https://www.bis.org/speeches/20261126-advancing-future-finance-foundation-scale",
+   "doi": "",
+   "source": "BIS — central bank speeches",
+   "venue": "",
+   "authors": [
+    "Chia Der Jiun"
+   ],
+   "date": "2026-11-26",
+   "origin": "rss:BIS — central bank speeches",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 1,
+    "themes": [
+     "digital",
+     "centres"
+    ],
+    "places": [],
+    "note": "Singapore MAS speech on fintech; relevant to digital financial infrastructure but insufficient text."
+   },
+   "featured": false
+  },
+  {
+   "id": "f4d6b41845",
+   "section": "archive",
+   "title": "BRICS: An Anti-Capitalist Critique",
+   "url": "https://hdl.handle.net/11250/5037941",
+   "doi": "",
+   "source": "NVA (Nasjonalt vitenarkiv)",
+   "venue": "NVA (Nasjonalt vitenarkiv)",
+   "authors": [
+    "Patrick H. Bond",
+    "Ana Saggioro Garcia"
+   ],
+   "date": "2015-08-20",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2283102736",
+   "year": 2015,
+   "work_type": "book",
+   "venue_id": "S7407153562",
+   "venue_type": "repository",
+   "publisher": "",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 0,
+    "labels": [
+     "preprint/repository"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "networks"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "networks"
+    ],
+    "places": [
+     "sao_paulo",
+     "johannesburg"
+    ],
+    "note": "Critical analysis of BRICS as sub-imperial structure and finance's role in subordination and dependency relations.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "e41584246b",
+   "section": "archive",
+   "title": "The rise of emerging powers in the global development finance architecture: The case of the BRICS and the New Development Bank",
+   "url": "https://doi.org/10.1080/10220461.2015.1089785",
+   "doi": "10.1080/10220461.2015.1089785",
+   "source": "South African Journal of International Affairs",
+   "venue": "South African Journal of International Affairs",
+   "authors": [
+    "Mzukisi Qobo",
+    "Mills Soko"
+   ],
+   "date": "2015-07-03",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W1911684511",
+   "year": 2015,
+   "work_type": "article",
+   "venue_id": "S134523523",
+   "venue_type": "journal",
+   "publisher": "Taylor & Francis",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Taylor & Francis",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "networks"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "networks",
+     "development_finance"
+    ],
+    "places": [],
+    "note": "NDB as counterweight to Western IFIs; examines whether BRICS can reform global financial system and challenge Western dominance.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "2d09aeb9cf",
+   "section": "archive",
+   "title": "Dilemma not Trilemma: The Global Financial Cycle and Monetary Policy Independence",
+   "url": "https://doi.org/10.3386/w21162",
+   "doi": "10.3386/w21162",
+   "source": "National Bureau of Economic Research",
+   "venue": "National Bureau of Economic Research",
+   "authors": [
+    "Hélène Rey"
+   ],
+   "date": "2015-05-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W1954685264",
+   "year": 2015,
+   "work_type": "report",
+   "venue_id": "S2809516038",
+   "venue_type": "repository",
+   "publisher": "National Bureau of Economic Research",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 0,
+    "labels": [
+     "preprint/repository"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 0,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "valuation"
+    ],
+    "places": [],
+    "note": "Global financial cycle and monetary policy dependence; illustrates how Northern finance constrains Southern central banks' independence.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "287cbaf0a2",
+   "section": "archive",
+   "title": "The BRICS‐led Development Bank: Purpose and Politics beyond the G20",
+   "url": "https://doi.org/10.1111/1758-5899.12167",
+   "doi": "10.1111/1758-5899.12167",
+   "source": "Global Policy",
+   "venue": "Global Policy",
+   "authors": [
+    "Gregory Chin"
+   ],
+   "date": "2014-09-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2039393577",
+   "year": 2014,
+   "work_type": "article",
+   "venue_id": "S17594912",
+   "venue_type": "journal",
+   "publisher": "Wiley",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Wiley",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "networks"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "networks",
+     "development_finance"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "New Development Bank as South–South financial institution; examines BRICS states' institutional interests and alternatives to Northern finance.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "0e41b35bf1",
+   "section": "archive",
+   "title": "Why Complementarity Matters for Stability—Hong Kong SAR and Singapore as Asian Financial Centers",
+   "url": "https://doi.org/10.5089/9781498334464.001",
+   "doi": "10.5089/9781498334464.001",
+   "source": "IMF Working Paper",
+   "venue": "IMF Working Paper",
+   "authors": [
+    "Vanessa Le Leslé",
+    "Franziska L. Ohnsorge",
+    "Minsuk Kim",
+    "Srikant Seshadri"
+   ],
+   "date": "2014-07-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2955694865",
+   "year": 2014,
+   "work_type": "article",
+   "venue_id": "S4210171147",
+   "venue_type": "journal",
+   "publisher": "International Monetary Fund",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "integration"
+    ],
+    "places": [],
+    "note": "Hong Kong and Singapore financial centre complementarity and regional network dynamics; model relevant to Southern centres comparison.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "aa7c0e27bd",
+   "section": "archive",
+   "title": "The Washington Consensus as transnational policy paradigm: Its origins, trajectory and likely successor",
+   "url": "https://doi.org/10.1080/09692290.2011.640435",
+   "doi": "10.1080/09692290.2011.640435",
+   "source": "Review of International Political Economy",
+   "venue": "Review of International Political Economy",
+   "authors": [
+    "Sarah L. Babb"
+   ],
+   "date": "2012-02-17",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2145046366",
+   "year": 2012,
+   "work_type": "article",
+   "venue_id": "S2875300",
+   "venue_type": "journal",
+   "publisher": "Routledge",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 4,
+    "labels": [
+     "watched journal",
+     "Routledge",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "imf_programmes"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "imf_programmes"
+    ],
+    "places": [],
+    "note": "Washington Consensus as transnational paradigm shapes IFI conditionality; foundational to understanding financial subordination mechanisms.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "8ca5bef6a3",
+   "section": "archive",
+   "title": "The BRICS: A Very Short Introduction",
+   "url": "https://doi.org/10.1093/actrade/9780198723394.001.0001",
+   "doi": "10.1093/actrade/9780198723394.001.0001",
+   "source": "Oxford University Press eBooks",
+   "venue": "Oxford University Press eBooks",
+   "authors": [
+    "Andrew Fenton Cooper"
+   ],
+   "date": "2016-04-28",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2346822651",
+   "year": 2016,
+   "work_type": "book",
+   "venue_id": "S4306463708",
+   "venue_type": "ebook platform",
+   "publisher": "Oxford University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "networks"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 1,
+    "themes": [
+     "networks"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "Overview of BRICS grouping; broad introduction without deep institutional or financial-centre analysis.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "745f2baabc",
+   "section": "archive",
+   "title": "The Status Quo Crisis: Global Financial Governance After the 2008 Meltdown",
+   "url": "https://doi.org/10.1093/acprof:oso/9780199973637.001.0001",
+   "doi": "10.1093/acprof:oso/9780199973637.001.0001",
+   "source": "Oxford University Press eBooks",
+   "venue": "Oxford University Press eBooks",
+   "authors": [
+    "Eric Helleiner"
+   ],
+   "date": "2014-07-18",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W4248946667",
+   "year": 2014,
+   "work_type": "book",
+   "venue_id": "S4306463708",
+   "venue_type": "ebook platform",
+   "publisher": "Oxford University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 1,
+    "themes": [
+     "subordination"
+    ],
+    "places": [],
+    "note": "Global financial governance post-2008; macro-level policy analysis without Southern financial centre or device focus.",
+    "quality": 2
+   },
+   "featured": false
+  }
+ ],
+ "digest": "This week's digest examines financial sovereignty and dependence in the Global South through three registers: the devices that enable it, the institutions that mediate it, and the constraints that shape it. Development and Change traces how green-finance instruments reproduce financial subordination despite growth rhetoric, while research on BRICS payment systems and India's international financial centre probe South–South alternatives and regulatory architectures. Shorter reports document Johannesburg's expansion into pan-African secondary listings, Port Louis's launch of an African credit rating agency as a counter to Northern valuators, and Vietnam's rating upgrade—each illustrating how Southern centres navigate or escape the North's financial hierarchy. Complementing these are analyses of Chinese sovereign lending and the New Development Bank's challenge to Western institutional dominance, alongside critical perspectives on BRICS and the Washington Consensus framework itself. Together, the material maps both how subordination operates through financial devices and how Southern professionals and states contest it."
+}
