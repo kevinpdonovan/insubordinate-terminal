@@ -1,0 +1,1078 @@
+{
+ "week": "2026-W50",
+ "published_at": "2026-12-08T11:42:02",
+ "items": [
+  {
+   "id": "6d80922125",
+   "section": "research",
+   "title": "La monnaie unique de la CEDEAO comme arène : polarisation des acteurs, représentations et luttes d'influence",
+   "url": "https://doi.org/10.83817/ric.v7i4.1940",
+   "doi": "10.83817/ric.v7i4.1940",
+   "source": "Revue Internationale du chercheur",
+   "venue": "Revue Internationale du chercheur",
+   "authors": [
+    "Kpinkponsou Marius VODOUNNON TOTIN",
+    "Konan Siméon Koffi"
+   ],
+   "date": "2026-12-03",
+   "origin": "openalex:query:CFA franc",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7242579716",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S7407065908",
+   "venue_type": "journal",
+   "publisher": "",
+   "watched": null,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 6,
+    "places": [
+     "abidjan"
+    ],
+    "themes": [
+     "subordination"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "subordination",
+     "centres",
+     "networks"
+    ],
+    "places": [
+     "abidjan"
+    ],
+    "note": "ECOWAS monetary union project as arena of financial asymmetry negotiation; South–South integration and sovereignty disputes.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "79f9ff954b",
+   "section": "research",
+   "title": "A Legal and Institutional Framework for a Common Digital Currencyunder the AfCFTA",
+   "url": "https://doi.org/10.65879/3070-6122.2026.2.12",
+   "doi": "10.65879/3070-6122.2026.2.12",
+   "source": "Journal of Illicit Trade Financial Crime and Compliance",
+   "venue": "Journal of Illicit Trade Financial Crime and Compliance",
+   "authors": [
+    "Kenneth Muriuki",
+    "Maurice Okumu",
+    "Justry Nyaberi"
+   ],
+   "date": "2026-12-01",
+   "origin": "openalex:query:CFA franc",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7242023982",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S5407056471",
+   "venue_type": "journal",
+   "publisher": "United Scholars Publishing",
+   "watched": null,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "subordination",
+     "networks",
+     "integration"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "digital",
+     "regulation",
+     "centres"
+    ],
+    "places": [
+     "abidjan",
+     "nairobi"
+    ],
+    "note": "AfCFTA digital currency platform; legal/institutional framework for African financial integration device.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "39a95d4f0b",
+   "section": "research",
+   "title": "Stablecoins and Monetary Sovereignty in Nigeria: A Conceptual Framework",
+   "url": "https://doi.org/10.55248/gengpi.07.1126.39044",
+   "doi": "10.55248/gengpi.07.1126.39044",
+   "source": "International Journal of Research Publication and Reviews",
+   "venue": "International Journal of Research Publication and Reviews",
+   "authors": [
+    "Oluwasesan O. Ibitoye"
+   ],
+   "date": "2026-11-30",
+   "origin": "openalex:query:monetary sovereignty Africa",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7242382905",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S4220651630",
+   "venue_type": "journal",
+   "publisher": "",
+   "watched": null,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [],
+    "themes": [
+     "subordination",
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "digital",
+     "subordination"
+    ],
+    "places": [],
+    "note": "Stablecoins and monetary sovereignty: conceptual framework for how digital assets threaten Southern financial autonomy.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "273adfebeb",
+   "section": "research",
+   "title": "India's Financial Sector: Reforms, Resilience and Digital Transformation",
+   "url": "https://doi.org/10.5281/zenodo.24552232",
+   "doi": "10.5281/zenodo.24552232",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Chaplot, Deepika",
+    "Rehan Akhtar"
+   ],
+   "date": "2026-11-26",
+   "origin": "openalex:query:India financial markets history",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7240050472",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S4306400562",
+   "venue_type": "repository",
+   "publisher": "European Organization for Nuclear Research",
+   "watched": null,
+   "quality_signals": {
+    "score": 0,
+    "labels": [
+     "preprint/repository"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 6,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "professionals",
+     "regulation"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Financial sector transformation post-1991; institutional evolution, regulatory reforms, and professional career structures.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "13290a8e18",
+   "section": "research",
+   "title": "Green Bond Market Development and Stock Market Reactions in Asia: A Descriptive and Event-Study Analysis",
+   "url": "https://doi.org/10.30687/wp/1827-3580/2026/01/019",
+   "doi": "10.30687/wp/1827-3580/2026/01/019",
+   "source": "Dipartimento di Economia – Working Papers",
+   "venue": "Dipartimento di Economia – Working Papers",
+   "authors": [
+    "Martina Nardon",
+    "Latansa Izzata Dien Elam"
+   ],
+   "date": "2026-11-25",
+   "origin": "openalex:query:local currency bond market",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7171661530",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S7407155419",
+   "venue_type": "journal",
+   "publisher": "",
+   "watched": null,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "integration",
+     "debt",
+     "development_finance"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "development_finance",
+     "valuation"
+    ],
+    "places": [
+     "bangkok",
+     "mumbai"
+    ],
+    "note": "Green bond market reactions across Asian listed firms; device adoption and market reception in Southern centres.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "7909db05f6",
+   "section": "research",
+   "title": "Fintech and the Future of Emerging Markets: Digital Financial Infrastructure, Market Access, and Economic Participation",
+   "url": "https://doi.org/10.5281/zenodo.24705444",
+   "doi": "10.5281/zenodo.24705444",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Hunter Hughes"
+   ],
+   "date": "2026-11-23",
+   "origin": "openalex:query:market devices finance",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7238857347",
+   "year": 2026,
+   "work_type": "report",
+   "venue_id": "S4306400562",
+   "venue_type": "repository",
+   "publisher": "European Organization for Nuclear Research",
+   "watched": null,
+   "quality_signals": {
+    "score": 0,
+    "labels": [
+     "preprint/repository"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 6,
+    "places": [],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "digital",
+     "centres"
+    ],
+    "places": [
+     "mumbai",
+     "bangkok",
+     "hcmc"
+    ],
+    "note": "Fintech as financial-centre deepening; digital infrastructure reshaping Southern markets and professional networks.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "6de410e885",
+   "section": "news",
+   "title": "B3 aposta em stablecoin brasileira para superar modelo de tokenização dos Estados Unidos",
+   "url": "https://bitnoticias.com.br/noticias/b3-aposta-em-stablecoin-brasileira",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-04",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "B3 stablecoin strategy positioning São Paulo against US tokenization model; competitive financial-centre device."
+   },
+   "featured": false
+  },
+  {
+   "id": "781a55d187",
+   "section": "news",
+   "title": "Techcombank shareholders approve plan to establish bank at Vietnam International Financial Center",
+   "url": "https://e.vnexpress.net/news/business/techcombank-shareholders-approve-plan-to-establish-bank-at-vietnam-international-financial-center-5151950.html",
+   "doi": "",
+   "source": "VnExpress International — Business",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "rss:VnExpress International — Business",
+   "scholarly": false,
+   "watched": null,
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [
+     "hcmc"
+    ],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "professionals",
+     "integration"
+    ],
+    "places": [
+     "hcmc"
+    ],
+    "note": "Techcombank establishing subsidiary at Vietnam International Financial Center; institution-building in HCMC financial-centre infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "cfe0591875",
+   "section": "news",
+   "title": "Nairobi Securities Exchange Partners With Circle to Explore Stablecoin-Powered Capital Markets",
+   "url": "https://techmoran.com/2026/12/03/nairobi-securities-exchange-partners-with-circle-to-explore-stablecoin-powered-capital-markets",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [
+    "africa-dev.io"
+   ],
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "centres",
+     "integration"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE exploring stablecoin integration; Nairobi's market infrastructure adopting digital-finance devices."
+   },
+   "featured": false
+  },
+  {
+   "id": "9216e4b454",
+   "section": "news",
+   "title": "Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for ...",
+   "url": "https://www.circle.com/pressroom/nairobi-securities-exchange-and-circle-collaborate-to-explore-onchain-infrastructure-for-capital-markets-in-kenya",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "watched": null,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration",
+     "regulation"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE-Circle stablecoin integration explores digital infrastructure reshaping Nairobi as financial centre."
+   },
+   "featured": false
+  },
+  {
+   "id": "00a483bb5b",
+   "section": "news",
+   "title": "Circle and Nairobi Securities Exchange Explore USDC and Arc for Kenya's Capital Markets",
+   "url": "https://www.binance.com/en/square/post/394881639409663",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [
+    "ad-hoc-news.de",
+    "crypto.news",
+    "cryptobriefing.com"
+   ],
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration",
+     "regulation"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE exploring USDC and Arc for onchain capital markets; direct innovation in market infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "b4efb2e11d",
+   "section": "news",
+   "title": "Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets",
+   "url": "https://finance.yahoo.com/markets/crypto/articles/circle-nairobi-securities-exchange-explore-160200982.html",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "Stablecoin adoption at NSE reshapes market infrastructure and cross-border capital flows."
+   },
+   "featured": false
+  },
+  {
+   "id": "92edbe8c80",
+   "section": "news",
+   "title": "Nairobi Securities Exchange Eyes USDC for Foreign Investment and Dividend Payments",
+   "url": "https://coinstats.app/news/d8dd16346b796ba0fe0d977d5075193dc3d7ce6b06b7a5d7c962c096c463f3dd_Nairobi-Securities-Exchange-Eyes-USDC-for-Foreign-Investment-and-Dividend-Payments",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [
+    "hokanews.com"
+   ],
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration",
+     "subordination"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE USDC adoption for foreign investment/dividends reshapes cross-border capital flows and centre infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "cc456a8028",
+   "section": "news",
+   "title": "Nairobi Securities Exchange Partners with Circle to Explore On-Chain Infrastructure",
+   "url": "https://www.kucoin.com/news/flash/nairobi-securities-exchange-partners-with-circle-to-explore-on-chain-infrastructure",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [
+    "cointrust.com"
+   ],
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE-Circle on-chain infrastructure partnership; direct innovation shaping Nairobi centre's technological position."
+   },
+   "featured": false
+  },
+  {
+   "id": "2c28b665a8",
+   "section": "news",
+   "title": "Circle, Kenya's Bourse to Explore Stablecoin, Blockchain Use - Bloomberg",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-03/circle-kenya-s-bourse-to-explore-stablecoin-blockchain-use",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-03",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE-Circle stablecoin and blockchain integration; market infrastructure device enabling centre development."
+   },
+   "featured": false
+  },
+  {
+   "id": "6d919eebc1",
+   "section": "news",
+   "title": "B3 e 6 bancos criam Open BRL, stablecoin atrelada ao real",
+   "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/11/30/b3-bancos-criam-open-brl-stablecoin-real",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-01",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "B3 and major banks creating Open BRL stablecoin: domestic financial device reshaping São Paulo's market infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "2b7c35d4f9",
+   "section": "news",
+   "title": "Green Finance and the Wall Street Consensus: ESG Bond Markets in Argentina and Brazil",
+   "url": "https://ri.conicet.gov.ar/items/f36be6a8-11f3-48fb-85e6-de86967669d7",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-11-30",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [
+     "subordination"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "subordination",
+     "valuation",
+     "development_finance"
+    ],
+    "places": [
+     "sao_paulo",
+     "santiago"
+    ],
+    "note": "ESG bond markets in Argentina and Brazil; directly examines financial device subordinating Global South to Wall Street consensus."
+   },
+   "featured": false
+  },
+  {
+   "id": "6ab1bc2f6d",
+   "section": "news",
+   "title": "How Nairobi bourse got its groove back - The Standard",
+   "url": "https://www.standardmedia.co.ke/business/financial-standard/article/2001547010/how-nairobi-bourse-",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-06",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "Nairobi Securities Exchange performance narrative; illustrates regional financial centre dynamics."
+   },
+   "featured": false
+  },
+  {
+   "id": "9f3b7c87db",
+   "section": "news",
+   "title": "African debt restructuring explained: from Zambia to Senegal - DNE Africa",
+   "url": "https://africa.dailynewsegypt.com/african-debt-restructuring-explained",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-06",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "abidjan"
+    ],
+    "themes": [
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "debt",
+     "subordination"
+    ],
+    "places": [],
+    "note": "African sovereign debt restructuring (Zambia, Senegal); illustrates subordination and dependency dynamics in Global South."
+   },
+   "featured": false
+  },
+  {
+   "id": "106d019827",
+   "section": "news",
+   "title": "Can catastrophe bonds through GIFT City make home insurance cheaper in India?",
+   "url": "https://www.moneycontrol.com/news/business/bonds-business/can-catastrophe-bonds-make-home-insurance-cheaper-in-india-14095939.html",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-04",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "integration",
+     "valuation"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Catastrophe bonds through GIFT City as novel financial device reshaping risk transfer and insurance infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "a8c6c6172c",
+   "section": "news",
+   "title": "Africa Eats has postponed its cross-listing on the Nairobi Securities Exchange less than two ...",
+   "url": "https://x.com/kenyanwalstreet/status/2128061130501165215",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-02",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "also_at": [],
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [
+     "networks",
+     "integration"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "integration"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "Cross-listing postponement on Nairobi Securities Exchange; direct indicator of local market depth and capital-raising capacity."
+   },
+   "featured": false
+  },
+  {
+   "id": "53e28f7493",
+   "section": "news",
+   "title": "Circle Inks Africa Stablecoin Pact With Luno, Targeting Nigeria, Kenya and South Africa",
+   "url": "https://finance.biggo.com/news/bb4119db-94ee-4053-8bcb-1dc069b12fd7",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-01",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [
+     "johannesburg",
+     "nairobi"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "digital",
+     "centres"
+    ],
+    "places": [
+     "nairobi",
+     "johannesburg"
+    ],
+    "note": "Stablecoin expansion into Nairobi, Kenya and South Africa; digital payment device reshaping African financial hubs."
+   },
+   "featured": false
+  },
+  {
+   "id": "61b17ac0ad",
+   "section": "grey",
+   "title": "Land, property and class power in Johannesburg’s urban regeneration",
+   "url": "https://roape.net/2026/12/02/land-property-and-class-power-in-johannesburgs-urban-regeneration",
+   "doi": "",
+   "source": "ROAPE blog",
+   "venue": "",
+   "authors": [
+    "ROAPE"
+   ],
+   "date": "2026-12-02",
+   "origin": "rss:ROAPE blog",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "urban"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "Analysis of urban regeneration, property value and class power in Johannesburg's inner city; directly engages financialisation of urban space."
+   },
+   "featured": false
+  },
+  {
+   "id": "710e123df3",
+   "section": "grey",
+   "title": "Made in China",
+   "url": "https://phenomenalworld.org/analysis/made-in-china",
+   "doi": "",
+   "source": "Phenomenal World",
+   "venue": "",
+   "authors": [
+    "Li Shuo"
+   ],
+   "date": "2026-12-01",
+   "origin": "rss:Phenomenal World",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "histories",
+     "china_finance"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "Chinese investment/engagement in Belém; South–South financial linkages and centre-building in Brazilian Amazon."
+   },
+   "featured": false
+  },
+  {
+   "id": "ade04c270a",
+   "section": "grey",
+   "title": "Polycrisis Adaptation in the Global South: Defining the concept and building adaptive development pathways through interconnected economic, environmental, technological and social crises",
+   "url": "https://doi.org/10.5281/zenodo.24708077",
+   "doi": "10.5281/zenodo.24708077",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Hunter Hughes"
+   ],
+   "date": "2026-11-22",
+   "origin": "openalex:reports:local currency bond market",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7238230189",
+   "year": 2026,
+   "work_type": "report",
+   "venue_id": "S4306400562",
+   "venue_type": "repository",
+   "publisher": "European Organization for Nuclear Research",
+   "watched": null,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 1,
+    "themes": [
+     "subordination"
+    ],
+    "places": [],
+    "note": "Polycrisis concept and Global South fiscal stress; contextual but not specific to financial centres/devices."
+   },
+   "featured": false
+  },
+  {
+   "id": "425ba07879",
+   "section": "archive",
+   "title": "Is the proposed East African Monetary Union an optimal currency area? a structural vector autoregression analysis",
+   "url": "https://doi.org/10.1016/j.worlddev.2005.06.006",
+   "doi": "10.1016/j.worlddev.2005.06.006",
+   "source": "World Development",
+   "venue": "World Development",
+   "authors": [
+    "Steven K. Buigut",
+    "Neven T. Valev"
+   ],
+   "date": "2005-11-03",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2025663063",
+   "year": 2005,
+   "work_type": "article",
+   "venue_id": "S85457386",
+   "venue_type": "journal",
+   "publisher": "Elsevier BV",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Elsevier",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "nairobi",
+     "abidjan"
+    ],
+    "note": "East African Monetary Union optimality; regional integration device relevant to financial-centre strategy.",
+    "quality": 2
+   },
+   "featured": false
+  }
+ ],
+ "digest": "This week we examine financial innovation and integration across the Global South, with particular attention to how digital devices and market infrastructure are being deployed—and contested—in competing visions of Southern autonomy. The ECOWAS monetary union project and AfCFTA digital currency framework emerge as sites of institutional struggle over financial sovereignty, while parallel developments in Nigeria's stablecoin debate and India's post-1991 sector transformation reveal how digital assets and regulatory reform reshape professional networks and monetary control. Regional exchanges from Nairobi to São Paulo are adopting stablecoins and blockchain infrastructure not merely as technical upgrades but as deliberate positioning against Northern financial dominance, though the circulation of ESG bond markets and catastrophe bonds through GIFT City suggests how Northern consensus can travel even through ostensibly Southern financial devices. We also track property financialisation in Johannesburg, sovereign debt restructuring across Africa, and South–South capital flows to ground these institutional developments in material geography and power."
+}
