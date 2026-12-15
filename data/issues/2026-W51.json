@@ -1,0 +1,1377 @@
+{
+ "week": "2026-W51",
+ "published_at": "2026-12-15T16:30:47",
+ "items": [
+  {
+   "id": "713b3aaa41",
+   "section": "research",
+   "title": "China’s global financial infrastructure: Rethinking Hong Kong as an international financial centre",
+   "url": "https://doi.org/10.1177/10245294261517543",
+   "doi": "10.1177/10245294261517543",
+   "source": "Competition & Change",
+   "venue": "Competition & Change",
+   "authors": [
+    "Cheng Fang"
+   ],
+   "date": "2026-12-12",
+   "origin": "openalex:query:financial centre Africa",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7250718607",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S187200255",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "watched": false,
+   "quality_signals": {
+    "score": 4,
+    "labels": [
+     "watched journal",
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 8,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "integration",
+     "china_finance",
+     "networks"
+    ],
+    "places": [],
+    "note": "Hong Kong Stock Exchange as China's financial infrastructure; relevant for understanding North–South linkages through exchange development.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "13bdc3cd63",
+   "section": "research",
+   "title": "Fintech-Led Transformation of India's Banking Sector: UPI, Neobanks, and the Future of Digital Financial Services",
+   "url": "https://doi.org/10.36948/ijfmr.2026.v08i06.93920",
+   "doi": "10.36948/ijfmr.2026.v08i06.93920",
+   "source": "International Journal For Multidisciplinary Research",
+   "venue": "International Journal For Multidisciplinary Research",
+   "authors": [
+    "Adlakha Aditi"
+   ],
+   "date": "2026-12-10",
+   "origin": "openalex:query:India financial markets history",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7250377739",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S4210207214",
+   "venue_type": "journal",
+   "publisher": "",
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 9,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "digital"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "integration",
+     "professionals"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "UPI and India Stack as digital public infrastructure reshaping Mumbai's financial integration and professional practice.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "a8a2b9362b",
+   "section": "research",
+   "title": "Sustainable Finance as a Financial Instrument in Indian Markets – A Review of Instruments, Regulatory Framework, and Market Development",
+   "url": "https://doi.org/10.67693/bjcr-xt47nypn",
+   "doi": "10.67693/bjcr-xt47nypn",
+   "source": "British Journal of Contemporary Research",
+   "venue": "British Journal of Contemporary Research",
+   "authors": [
+    "Gregory John"
+   ],
+   "date": "2026-12-10",
+   "origin": "openalex:query:local currency bond market",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7250264346",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S7407062999",
+   "venue_type": "journal",
+   "publisher": "Bexford Publishing",
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 8,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [
+     "development_finance",
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "valuation",
+     "development_finance",
+     "professionals"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Green bonds, ESG instruments and SEBI regulation as valuation devices deepening Mumbai's capital market.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "8af648c3b1",
+   "section": "research",
+   "title": "Capital and the Countryside: Revisiting the Finance-Driven Land Rush in Planetary Perspective",
+   "url": "https://doi.org/10.14361/9783839480281",
+   "doi": "10.14361/9783839480281",
+   "source": "Kritische Landforschung",
+   "venue": "Kritische Landforschung",
+   "authors": [
+    "Stefan Ouma"
+   ],
+   "date": "2026-12-09",
+   "origin": "openalex:authors",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7250091686",
+   "year": 2026,
+   "work_type": "book",
+   "venue_id": "S4393919423",
+   "venue_type": "book series",
+   "publisher": "Transcript Verlag",
+   "watched": true,
+   "quality_signals": {
+    "score": 3,
+    "labels": [
+     "watched author",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 7,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "valuation"
+    ],
+    "places": [],
+    "note": "Finance-driven land financialisation in Global South; asset transformation relevant to subordination critique.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "71320e12cd",
+   "section": "research",
+   "title": "From soft law to hard law: the G20 and the making of international financial norms",
+   "url": "https://doi.org/10.1057/s41261-026-00378-2",
+   "doi": "10.1057/s41261-026-00378-2",
+   "source": "Journal of Banking Regulation",
+   "venue": "Journal of Banking Regulation",
+   "authors": [
+    "Xenia Seabright"
+   ],
+   "date": "2026-12-09",
+   "origin": "openalex:query:international financial centre",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7249881964",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S185277049",
+   "venue_type": "journal",
+   "publisher": "Palgrave Macmillan",
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Palgrave",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "regulation",
+     "imf_programmes"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "regulation",
+     "imf_programmes"
+    ],
+    "places": [],
+    "note": "G20 soft-to-hard law pathway in banking regulation; relevant to understanding regulatory device circulation North–South.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "12573824e0",
+   "section": "research",
+   "title": "A Book Review of Bankrupting the Third World: How the Global Elite Drown Poor Nations in a Sea of Debt in the Context of Contemporary Philippine Economic Realities",
+   "url": "https://doi.org/10.5281/zenodo.25016362",
+   "doi": "10.5281/zenodo.25016362",
+   "source": "Zenodo (CERN European Organization for Nuclear Research)",
+   "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+   "authors": [
+    "Geuel John Rivera"
+   ],
+   "date": "2026-12-09",
+   "origin": "openalex:query:sovereign debt Africa",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7249482130",
+   "year": 2026,
+   "work_type": "article",
+   "venue_id": "S4306400562",
+   "venue_type": "repository",
+   "publisher": "European Organization for Nuclear Research",
+   "quality_signals": {
+    "score": 0,
+    "labels": [
+     "preprint/repository"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "subordination",
+     "debt"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "imf_programmes",
+     "debt"
+    ],
+    "places": [],
+    "note": "Book review on Third World debt and multilateral conditionality; relevant to subordination but generic treatment without case-study depth.",
+    "quality": 1
+   },
+   "featured": false
+  },
+  {
+   "id": "e8b1d9dc43",
+   "section": "news",
+   "title": "BRVM : pourquoi le régulateur enquête sur les placements éclair de Coris Bank",
+   "url": "https://www.jeuneafrique.com/1870923/economie-entreprises/brvm-pourquoi-le-regulateur-enquete-sur-les-placements-eclair-de-coris-bank",
+   "doi": "",
+   "source": "Jeune Afrique — Économie",
+   "venue": "",
+   "authors": [
+    "Baudelaire MieuMathieu Galtier"
+   ],
+   "date": "2026-12-14",
+   "origin": "rss:Jeune Afrique — Économie",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "abidjan"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "regulation",
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "abidjan"
+    ],
+    "note": "BRVM regulator investigates Coris Bank's rapid IPO placements; may trigger rule revision on listing procedures."
+   },
+   "featured": false
+  },
+  {
+   "id": "4f5f0ca6a7",
+   "section": "news",
+   "title": "Nairobi Securities Exchange seeks virtual assets licence and eyes stablecoins as Nigeria ...",
+   "url": "https://techpoint.africa/news/nse-virtual-assets-licence",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-12",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "regulation"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE pursuing fintech/stablecoins regulatory framework; directly explores Nairobi's financial-centre innovation strategy."
+   },
+   "featured": false
+  },
+  {
+   "id": "911faf8a00",
+   "section": "news",
+   "title": "The NSE and Crypto: How Nairobi Securities Exchange Plans to Trade Digital Coins and ...",
+   "url": "https://techweez.com/2026/12/12/the-nse-and-crypto-how-nairobi-securities-exchange-plans-to-trade-digital-coins-and-tokenized-investments",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-12",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "digital",
+     "regulation",
+     "centres"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "NSE's digital-asset strategy reveals how Nairobi centre repositions for crypto/blockchain infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "18a86c3eeb",
+   "section": "news",
+   "title": "The Nairobi Securities Exchange (NSE) has listed global depositary receipts valued at KSh8 ...",
+   "url": "https://www.facebook.com/tastvke/videos/the-nairobi-securities-exchange-nse-has-listed-global-depositary-receipts-valued/1154640463853711",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-11",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "GDR listing at NSE demonstrates device enabling cross-border capital raising and regional market integration."
+   },
+   "featured": false
+  },
+  {
+   "id": "2cacb58103",
+   "section": "news",
+   "title": "Dangote Refinery lists Ksh.8.44 billion shares on Nairobi Securities Exchange",
+   "url": "https://citizen.digital/article/dangote-refinery-lists-ksh844-billion-shares-on-nairobi-securities-exchange-n395358",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-09",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "nairobi"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "integration",
+     "professionals"
+    ],
+    "places": [
+     "nairobi"
+    ],
+    "note": "Major West African firm lists via GDR on Nairobi exchange; South–South financial linkage and listing device."
+   },
+   "featured": false
+  },
+  {
+   "id": "b7a029150c",
+   "section": "news",
+   "title": "Brazil Turns to China's Bond Market With $750 Million Panda Bond Sale",
+   "url": "https://chinaglobalsouth.com/2026/12/08/brazil-china-panda-bonds-yuan-internationalization",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-08",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [
+     "china_finance"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "debt",
+     "china_finance",
+     "networks"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "Brazil panda bond issuance on China's market; South-South debt and renminbi internationalisation via São Paulo capital linkage."
+   },
+   "featured": false
+  },
+  {
+   "id": "2ebfb2cc02",
+   "section": "news",
+   "title": "Vietnam's New Financial Center Turns Foreign Appetite Into Deals",
+   "url": "https://gfmag.com/banking/vietnams-new-financial-center-turns-foreign-appetite-into-deals",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-08",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "hcmc"
+    ],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "centres",
+     "integration"
+    ],
+    "places": [
+     "hcmc"
+    ],
+    "note": "Direct case-study city financial centre strategy and foreign capital attraction in Ho Chi Minh City."
+   },
+   "featured": false
+  },
+  {
+   "id": "f377018638",
+   "section": "news",
+   "title": "HSBC launches India's first multi-currency bank account at GIFT City - Business Standard",
+   "url": "https://www.business-standard.com/companies/news/hsbc-launches-india-s-first-multi-currency-bank-account-at-gift-city-126121401304_1.html",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-14",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "integration",
+     "centres"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "GIFT City multi-currency account signals Mumbai's integration into global financial infrastructure."
+   },
+   "featured": false
+  },
+  {
+   "id": "f77a5fd9a2",
+   "section": "news",
+   "title": "South African Institute of International Affairs on X: \" NEW RESEARCH | #AfCRA's success ...",
+   "url": "https://x.com/SAIIA_info/status/2131365823289631192",
+   "doi": "",
+   "source": "Google Alert",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-13",
+   "origin": "email:Google Alerts (email)",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "johannesburg"
+    ],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "valuation",
+     "regulation"
+    ],
+    "places": [
+     "johannesburg"
+    ],
+    "note": "Credit-ratings agency (AfCRA) research; relevant to Johannesburg's valuation-infrastructure autonomy strategy."
+   },
+   "featured": false
+  },
+  {
+   "id": "c60aead262",
+   "section": "grey",
+   "title": "Africa’s new credit rating agency must earn investors’ trust",
+   "url": "https://blogs.lse.ac.uk/africaatlse/2026/12/09/africas-new-credit-rating-agency-must-earn-investors-trust",
+   "doi": "",
+   "source": "LSE Africa at LSE",
+   "venue": "",
+   "authors": [
+    "Emily Awuor Oyugi"
+   ],
+   "date": "2026-12-09",
+   "origin": "rss:LSE Africa at LSE",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [
+     "valuation"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 3,
+    "themes": [
+     "valuation",
+     "subordination",
+     "centres"
+    ],
+    "places": [
+     "abidjan"
+    ],
+    "note": "Africa Credit Rating Agency establishment addresses sovereign risk assessment and pricing—key device for African financial independence."
+   },
+   "featured": false
+  },
+  {
+   "id": "62a5ae3855",
+   "section": "grey",
+   "title": "Presentation of the Financial Stability Report Second Half 2026",
+   "url": "https://www.bis.org/speeches/20261210-presentation-financial-stability-report-second-half-2026",
+   "doi": "",
+   "source": "BIS — central bank speeches",
+   "venue": "",
+   "authors": [
+    "Rosanna Costa"
+   ],
+   "date": "2026-12-10",
+   "origin": "rss:BIS — central bank speeches",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "santiago"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "regulation"
+    ],
+    "places": [
+     "santiago"
+    ],
+    "note": "Central Bank of Chile financial stability presentation; institutional regulatory assessment and macroprudential posture in Santiago."
+   },
+   "featured": false
+  },
+  {
+   "id": "fe1c56382b",
+   "section": "grey",
+   "title": "Small loans, big storms: microfinance institutions’ exposure to physical climate risks in India",
+   "url": "https://doi.org/10.21953/researchonline.lse.ac.uk.00142523",
+   "doi": "10.21953/researchonline.lse.ac.uk.00142523",
+   "source": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+   "venue": "London School of Economics and Political Science Theses Online (London School of Economics and Political Science)",
+   "authors": [
+    "Arunima Sharan",
+    "Anu Jogesh",
+    "Joe Feyertag",
+    "Sandeep Bhattacharya"
+   ],
+   "date": "2026-12-10",
+   "origin": "openalex:reports:financial centre",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W7250250742",
+   "year": 2026,
+   "work_type": "report",
+   "venue_id": "S4306400050",
+   "venue_type": "repository",
+   "publisher": "London School of Economics and Political Science",
+   "kw": {
+    "pass": true,
+    "score": 2,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "development_finance"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "Microfinance climate-risk exposure in India; relevant to financial fragility and subordination dynamics."
+   },
+   "featured": false
+  },
+  {
+   "id": "30aeb52a33",
+   "section": "grey",
+   "title": "India’s debt markets - shaping the next chapter",
+   "url": "https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter",
+   "doi": "",
+   "source": "BIS — central bank speeches",
+   "venue": "",
+   "authors": [
+    "Rohit Jain"
+   ],
+   "date": "2026-12-08",
+   "origin": "rss:BIS — central bank speeches",
+   "scholarly": false,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "mumbai"
+    ],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "debt",
+     "professionals"
+    ],
+    "places": [
+     "mumbai"
+    ],
+    "note": "RBI deputy governor on India's debt markets strategy; directly relevant to Mumbai financial centre development."
+   },
+   "featured": false
+  },
+  {
+   "id": "1d3984a33f",
+   "section": "grey",
+   "title": "Brazil - Financial Sector Assessment Program: Technical Note on Housing Finance",
+   "url": "http://documents.worldbank.org/curated/en/099121126100024524",
+   "doi": "",
+   "source": "World Bank · Financial Sector Assessment Program (FSAP)",
+   "venue": "",
+   "authors": [],
+   "date": "2026-12-01",
+   "origin": "worldbank:credit rating",
+   "scholarly": false,
+   "country": "Brazil",
+   "watched": null,
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [
+     "sao_paulo"
+    ],
+    "themes": [
+     "urban"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "development_finance",
+     "urban",
+     "imf_programmes"
+    ],
+    "places": [
+     "sao_paulo"
+    ],
+    "note": "World Bank FSAP on Brazilian housing finance; illuminates domestic credit architecture and development-finance policy."
+   },
+   "featured": false
+  },
+  {
+   "id": "5cb69189e2",
+   "section": "archive",
+   "title": "Perpetual decline or persistent dominance? Uncovering Anglo-America’s true structural power in global finance",
+   "url": "https://doi.org/10.1017/s0260210516000206",
+   "doi": "10.1017/s0260210516000206",
+   "source": "Review of International Studies",
+   "venue": "Review of International Studies",
+   "authors": [
+    "Jan Fichtner"
+   ],
+   "date": "2016-06-29",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2472169877",
+   "year": 2016,
+   "work_type": "article",
+   "venue_id": "S131264395",
+   "venue_type": "journal",
+   "publisher": "Cambridge University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "subordination",
+     "professionals"
+    ],
+    "places": [],
+    "note": "Anglo-America's structural power in global finance via NY-LON axis; theorizes persistent Northern dominance against declinist narratives.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "759d3e7edb",
+   "section": "archive",
+   "title": "The role of elites in the co-evolution of international financial markets and financial centres: The case of Luxembourg",
+   "url": "https://doi.org/10.1177/1024529415623715",
+   "doi": "10.1177/1024529415623715",
+   "source": "Competition & Change",
+   "venue": "Competition & Change",
+   "authors": [
+    "Sabine Dörry"
+   ],
+   "date": "2015-12-29",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2338331841",
+   "year": 2015,
+   "work_type": "article",
+   "venue_id": "S187200255",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 4,
+    "labels": [
+     "watched journal",
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "professionals",
+     "histories"
+    ],
+    "places": [],
+    "note": "Co-evolution of financial centre with elites and path creation; methodologically relevant study of how local actors shape financial economies.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "3e9a177936",
+   "section": "archive",
+   "title": "The world cities of Hong Kong and Singapore: Network hubs of global finance",
+   "url": "https://doi.org/10.1177/0020715215608230",
+   "doi": "10.1177/0020715215608230",
+   "source": "International Journal of Comparative Sociology",
+   "venue": "International Journal of Comparative Sociology",
+   "authors": [
+    "David Ralph Meyer"
+   ],
+   "date": "2015-06-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2279582989",
+   "year": 2015,
+   "work_type": "article",
+   "venue_id": "S89717723",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [],
+    "themes": [
+     "professionals"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "networks",
+     "professionals",
+     "subordination"
+    ],
+    "places": [],
+    "note": "Qualitative interviews with financiers in Hong Kong and Singapore; ethnographic study of how regional centres produce finance through networks.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "678539785b",
+   "section": "archive",
+   "title": "World cities under conditions of financialized globalization: Towards an augmented world city hypothesis",
+   "url": "https://doi.org/10.1177/0309132514558441",
+   "doi": "10.1177/0309132514558441",
+   "source": "Progress in Human Geography",
+   "venue": "Progress in Human Geography",
+   "authors": [
+    "David Bassens",
+    "Michiel van Meeteren"
+   ],
+   "date": "2014-12-10",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W1995406737",
+   "year": 2014,
+   "work_type": "article",
+   "venue_id": "S193412822",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "subordination",
+     "professionals"
+    ],
+    "places": [],
+    "note": "World city hypothesis applied to financialization; theorizes how financial centres reproduce uneven development through advanced services.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "814d9b9bcf",
+   "section": "archive",
+   "title": "The economic geography of offshore incorporation in tax havens and offshore financial centres: the case of Chinese MNEs",
+   "url": "https://doi.org/10.1093/jeg/lbt040",
+   "doi": "10.1093/jeg/lbt040",
+   "source": "Journal of Economic Geography",
+   "venue": "Journal of Economic Geography",
+   "authors": [
+    "Peter Jennings Buckley",
+    "Dylan Sutherland",
+    "Hinrich Voss",
+    "Ahmad El-Gohari"
+   ],
+   "date": "2013-12-13",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2110684722",
+   "year": 2013,
+   "work_type": "article",
+   "venue_id": "S46039370",
+   "venue_type": "journal",
+   "publisher": "Oxford University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 4,
+    "labels": [
+     "watched journal",
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "subordination",
+     "centres",
+     "integration"
+    ],
+    "places": [],
+    "note": "Emerging-market MNE use of offshore centres and tax havens; illuminates South–North and intra-South financial linkages via round-tripping.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "1fe5df9679",
+   "section": "archive",
+   "title": "The Dark Side of NY–LON: Financial Centres and the Global Financial Crisis",
+   "url": "https://doi.org/10.1177/0042098012474513",
+   "doi": "10.1177/0042098012474513",
+   "source": "Urban Studies",
+   "venue": "Urban Studies",
+   "authors": [
+    "Dariusz Wójcik"
+   ],
+   "date": "2013-02-05",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W3126022994",
+   "year": 2013,
+   "work_type": "article",
+   "venue_id": "S50366009",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [],
+    "themes": [
+     "professionals"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "subordination",
+     "professionals"
+    ],
+    "places": [],
+    "note": "New York–London axis in global financial crisis; demonstrates Northern centre dominance and connectivity that structures subordination.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "9ca14a3733",
+   "section": "archive",
+   "title": "The geography of equity listing and financial centre competition in mainland China and Hong Kong",
+   "url": "https://doi.org/10.1093/jeg/lbr046",
+   "doi": "10.1093/jeg/lbr046",
+   "source": "Journal of Economic Geography",
+   "venue": "Journal of Economic Geography",
+   "authors": [
+    "Bas Karreman",
+    "Bert van der Knaap"
+   ],
+   "date": "2012-02-04",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2142220000",
+   "year": 2012,
+   "work_type": "article",
+   "venue_id": "S46039370",
+   "venue_type": "journal",
+   "publisher": "Oxford University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 4,
+    "labels": [
+     "watched journal",
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 7,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "integration",
+     "professionals"
+    ],
+    "places": [],
+    "note": "Equity listing geography and financial centre competition; illustrates how listing decisions reflect centre hierarchies and competitive positioning.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "a0856c5c0f",
+   "section": "archive",
+   "title": "The Financial Centres of Shanghai and Hong Kong: Competition or Complementarity?",
+   "url": "https://doi.org/10.1068/a40230",
+   "doi": "10.1068/a40230",
+   "source": "Environment and Planning A Economy and Space",
+   "venue": "Environment and Planning A Economy and Space",
+   "authors": [
+    "Bas Karreman",
+    "Bert van der Knaap"
+   ],
+   "date": "2009-03-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2126301802",
+   "year": 2009,
+   "work_type": "article",
+   "venue_id": "S87933477",
+   "venue_type": "journal",
+   "publisher": "SAGE Publishing",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "SAGE",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 4,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "integration",
+     "networks"
+    ],
+    "places": [],
+    "note": "Competition and complementarity between Shanghai and Hong Kong as financial centres; illustrates South–South centre dynamics and listing geographies.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "8d2d270bc0",
+   "section": "archive",
+   "title": "Banks and the emergence of Hong Kong as an international financial center",
+   "url": "https://doi.org/10.1016/s1042-4431(02)00017-3",
+   "doi": "10.1016/s1042-4431(02)00017-3",
+   "source": "Journal of International Financial Markets Institutions and Money",
+   "venue": "Journal of International Financial Markets Institutions and Money",
+   "authors": [
+    "Catherine R. Schenk"
+   ],
+   "date": "2002-09-09",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2089016092",
+   "year": 2002,
+   "work_type": "article",
+   "venue_id": "S82743730",
+   "venue_type": "journal",
+   "publisher": "Elsevier BV",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "Elsevier",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "centres"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "histories",
+     "professionals"
+    ],
+    "places": [],
+    "note": "Historical role of banks in Hong Kong's emergence as financial centre; relevant postcolonial financial history outside project scope.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "a0a513fcea",
+   "section": "archive",
+   "title": "Hong Kong as a Global Metropolis",
+   "url": "https://doi.org/10.1017/cbo9780511493669",
+   "doi": "10.1017/cbo9780511493669",
+   "source": "Cambridge University Press eBooks",
+   "venue": "Cambridge University Press eBooks",
+   "authors": [
+    "David Ralph Meyer"
+   ],
+   "date": "2000-05-04",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W2071909573",
+   "year": 2000,
+   "work_type": "book",
+   "venue_id": "S4306462995",
+   "venue_type": "ebook platform",
+   "publisher": "Cambridge University Press",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 2,
+    "labels": [
+     "University Press",
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 3,
+    "places": [],
+    "themes": [],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "histories",
+     "professionals",
+     "networks"
+    ],
+    "places": [],
+    "note": "Hong Kong's postcolonial financial history and role as China's window to world economy; traces colonial origins to 1997 handover.",
+    "quality": 2
+   },
+   "featured": false
+  },
+  {
+   "id": "e2040e4cbc",
+   "section": "archive",
+   "title": "Money and Finance in Hong Kong: Retrospect and Prospect",
+   "url": "https://doi.org/10.1142/3799",
+   "doi": "10.1142/3799",
+   "source": "CO-PUBLISHED WITH SINGAPORE UNIVERSITY PRESS eBooks",
+   "venue": "CO-PUBLISHED WITH SINGAPORE UNIVERSITY PRESS eBooks",
+   "authors": [
+    "Y. C. Jao",
+    "National University of Singapore"
+   ],
+   "date": "1998-05-01",
+   "origin": "openalex:citations",
+   "scholarly": true,
+   "openalex_id": "https://openalex.org/W4234301258",
+   "year": 1998,
+   "work_type": "book",
+   "venue_id": "S4306486592",
+   "venue_type": "ebook platform",
+   "publisher": "",
+   "cited_by_this_week": 1,
+   "quality_signals": {
+    "score": 1,
+    "labels": [
+     "peer-reviewed"
+    ]
+   },
+   "kw": {
+    "pass": true,
+    "score": 5,
+    "places": [],
+    "themes": [
+     "centres",
+     "histories"
+    ],
+    "reason": ""
+   },
+   "ai": {
+    "relevance": 2,
+    "themes": [
+     "centres",
+     "histories",
+     "regulation"
+    ],
+    "places": [],
+    "note": "Hong Kong currency board, exchange rate regime, and centre status post-1997; illuminates monetary devices and postcolonial financial sovereignty.",
+    "quality": 2
+   },
+   "featured": false
+  }
+ ],
+ "digest": "This week's digest examines how financial centres in the Global South are constructing autonomous infrastructure and regulatory capacity. Research on India's digital payments ecosystem and green-bond frameworks reveals how Mumbai integrates into global finance through domestically designed devices rather than imported systems. Parallel reporting from Nairobi and Abidjan documents institutional innovation—the NSE's digital-asset licensing, the BRVM's tightened listing protocols, and Africa's new credit-rating agency—suggesting deliberate efforts to capture valuation authority and cross-border capital flows. We also feature analysis of South–South linkages, including Brazil's renminbi-denominated bond issuance and West African firms listing via Nairobi; archival work on Hong Kong and Shanghai's competitive positioning; and theoretical work on how financial elites and regulatory devices reproduce or resist Northern structural power. These items illuminate the channels, tools, and disputes through which Southern centres negotiate their place in global finance."
+}
