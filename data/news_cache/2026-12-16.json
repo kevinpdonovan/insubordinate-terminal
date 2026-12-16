@@ -1,12 +1,30 @@
 {
  "GDELT global news search": {
-  "items": [],
-  "note": "stopped after 3 refusals; 4 queries skipped; (\"financial centre\" OR \"financial center… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22financial+",
+  "items": [
+   {
+    "id": "ec0413ffac",
+    "section": "news",
+    "title": "Moody opens GIFT City office , targets Indian and offshore issuers for global ratings",
+    "url": "https://www.thehindubusinessline.com/money-and-banking/moodys-opens-gift-city-office-targets-indian-and-offshore-issuers-for-global-ratings/article71821228.ece",
+    "doi": "",
+    "source": "thehindubusinessline.com",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-16",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "English",
+    "source_country": "India"
+   }
+  ],
+  "note": "stopped after 3 refusals; 4 queries skipped; (\"stock exchange\" OR \"securities exchang… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22stock+exch",
   "ok": false
  },
  "GDELT — Bloomberg": {
   "items": [],
-  "note": "",
-  "ok": true
+  "note": "(Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya+OR+Nigeria+OR+%22South+Africa%22+OR+Morocc",
+  "ok": false
  }
 }
