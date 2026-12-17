@@ -1,0 +1,98 @@
+{
+ "GDELT global news search": {
+  "items": [
+   {
+    "id": "764c23683f",
+    "section": "news",
+    "title": "Stocks to focus today : Tech Mahindra , IEX , Dr Reddy , IREDA , Refex Ind , NBCC , TVS Motor and others",
+    "url": "https://www.thehindubusinessline.com/markets/stocks-to-focus-today-tech-mahindra-iex-dr-reddys-ireda-refex-ind-nbcc-tvs-motor-and-others/article71775661.ece",
+    "doi": "",
+    "source": "thehindubusinessline.com",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-04",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "English",
+    "source_country": "India"
+   },
+   {
+    "id": "2984900bbb",
+    "section": "news",
+    "title": "农村版杀猪盘 上演 ： 老人们要掏 诚意金 ； 记者现场调查 ， 部门联动执法紧急叫停 _ 社会民生 _ 浏阳日报 - 浏阳网",
+    "url": "https://lyrb.com.cn/content/646056/96/16535493.html",
+    "doi": "",
+    "source": "lyrb.com.cn",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-04",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "Chinese",
+    "source_country": "China"
+   },
+   {
+    "id": "7ab61e0b25",
+    "section": "news",
+    "title": "当好排头兵 创造新辉煌丨柏加镇 ： 一天出货超百车 ， 线上引流天南海北客 _ 浏阳要闻 _ 浏阳日报 - 浏阳网",
+    "url": "https://lyrb.com.cn/content/646056/96/16535555.html",
+    "doi": "",
+    "source": "lyrb.com.cn",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-04",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "Chinese",
+    "source_country": "China"
+   },
+   {
+    "id": "c7bedbdee3",
+    "section": "news",
+    "title": "浏阳 ： 一本 阳光账单 ， 算清小区治理明白账 _ 社会民生 _ 浏阳日报 - 浏阳网",
+    "url": "https://lyrb.com.cn/content/646056/96/16535463.html",
+    "doi": "",
+    "source": "lyrb.com.cn",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-04",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "Chinese",
+    "source_country": "China"
+   },
+   {
+    "id": "28ddfa6a6e",
+    "section": "news",
+    "title": "The Olympics of Pageantry : Miss Universe Hong Kong 2026 Jen Zhou Returns from Puerto Rico with Lessons in Global Branding , Sisterhood , and a 2027 Vision",
+    "url": "https://portal.sina.com.hk/finance/finance-mediaoutreachnewswire/media-outreach/2026/12/04/2006031/the-olympics-of-pageantry-miss-universe-hong-kong-2026-jen-zhou-returns-from-puerto-rico-with-lessons-in-global-branding-sisterhood-and-a-2027-vision",
+    "doi": "",
+    "source": "portal.sina.com.hk",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-04",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "English",
+    "source_country": "Hong Kong"
+   }
+  ],
+  "note": "stopped after 3 refusals; 2 queries skipped; (\"stock exchange\" OR \"securities exchang… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22stock+exch",
+  "ok": false
+ },
+ "GDELT — Bloomberg": {
+  "items": [],
+  "note": "(Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya+OR+Nigeria+OR+%22South+Africa%22+OR+Morocc",
+  "ok": false
+ }
+}
