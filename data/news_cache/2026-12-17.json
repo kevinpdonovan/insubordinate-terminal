@@ -1,0 +1,47 @@
+{
+ "GDELT global news search": {
+  "items": [
+   {
+    "id": "89e8768ee8",
+    "section": "news",
+    "title": "Tarcísio , depois do martelo – André Vieira – Brasil 247",
+    "url": "https://www.brasil247.com/blog/tarcisio-depois-do-martelo",
+    "doi": "",
+    "source": "brasil247.com",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-17",
+    "summary": "",
+    "origin": "gdelt:(\"stock exchange\" OR \"securities exchange\" OR bourse OR \"cap",
+    "scholarly": false,
+    "filter": true,
+    "language": "Portuguese",
+    "source_country": "Brazil"
+   },
+   {
+    "id": "815aa96e5a",
+    "section": "news",
+    "title": "Stocks to Watch : 17 दिसंबर को फोकस में रहेंगे ये 10 स्टॉक्स , पतंजलि से लेकर जियो फाइनेंशियल तक शामिल",
+    "url": "https://hindi.moneycontrol.com/news/markets/stocks-to-watch-on-december-17-2026-shares-in-focus-due-to-buyback-block-deal-new-projects-investments-and-india-eu-trade-deal-2488326.html",
+    "doi": "",
+    "source": "hindi.moneycontrol.com",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-16",
+    "summary": "",
+    "origin": "gdelt:(\"stock exchange\" OR \"securities exchange\" OR bourse OR \"cap",
+    "scholarly": false,
+    "filter": true,
+    "language": "Hindi",
+    "source_country": "India"
+   }
+  ],
+  "note": "stopped after 3 refusals; 3 queries skipped; (\"financial centre\" OR \"financial center… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22financial+",
+  "ok": false
+ },
+ "GDELT — Bloomberg": {
+  "items": [],
+  "note": "(Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya+OR+Nigeria+OR+%22South+Africa%22+OR+Morocc",
+  "ok": false
+ }
+}
