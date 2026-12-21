@@ -18348,5 +18348,1271 @@
   "type": "ebook platform",
   "publisher": "",
   "doaj": false
+ },
+ "S7407056385": {
+  "name": "Institutional Repositories DataBase (IRDB)",
+  "type": "repository",
+  "publisher": "National Institute of Informatics",
+  "doaj": false
+ },
+ "S4306401902": {
+  "name": "Digital Access to Libraries (Université catholique de Louvain (UCL), l'Université de Namur (UNamur) and the Université Saint-Louis (USL-B))",
+  "type": "repository",
+  "publisher": "UCLouvain",
+  "doaj": false
+ },
+ "S4210192031": {
+  "name": "Mathematics",
+  "type": "journal",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "doaj": true
+ },
+ "S181098927": {
+  "name": "The Sociological Review",
+  "type": "journal",
+  "publisher": "SAGE Publishing",
+  "doaj": false
+ },
+ "S4210168073": {
+  "name": "Intelligence & National Security",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S59089974": {
+  "name": "Journal of Public Health Policy",
+  "type": "journal",
+  "publisher": "Palgrave Macmillan",
+  "doaj": false
+ },
+ "S4210199257": {
+  "name": "Engineering Reports",
+  "type": "journal",
+  "publisher": "Wiley",
+  "doaj": true
+ },
+ "S7407075244": {
+  "name": "Innovations in Science and Technologies",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S152281954": {
+  "name": "English for Specific Purposes",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S4210227382": {
+  "name": "Journal of Thu Dau Mot University",
+  "type": "journal",
+  "publisher": "Thu Dau Mot University",
+  "doaj": false
+ },
+ "S2764824119": {
+  "name": "Real Estate Management and Valuation",
+  "type": "journal",
+  "publisher": "De Gruyter Open",
+  "doaj": true
+ },
+ "S5407055215": {
+  "name": "International Journal of Economic Social Science and Management LAW",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S2764980737": {
+  "name": "The Philippine Review of Economics",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210214577": {
+  "name": "E+M Ekonomie a Management",
+  "type": "journal",
+  "publisher": "Technical University of Liberec",
+  "doaj": false
+ },
+ "S4210209665": {
+  "name": "Distinktion: Journal of Social Theory",
+  "type": "journal",
+  "publisher": "Routledge",
+  "doaj": false
+ },
+ "S4220651221": {
+  "name": "Stosunki Międzynarodowe",
+  "type": "journal",
+  "publisher": "Faculty of 1000",
+  "doaj": true
+ },
+ "S2737445744": {
+  "name": "Textos & Contextos (Porto Alegre)",
+  "type": "journal",
+  "publisher": "Editora da Pontifícia Universidade Católica do Rio Grande do Sul (EDIPUCRS)",
+  "doaj": true
+ },
+ "S7407062480": {
+  "name": "Journal of Global Social Transformation",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210175221": {
+  "name": "Asia-Pacific Journal of Regional Science",
+  "type": "journal",
+  "publisher": "Springer Science+Business Media",
+  "doaj": false
+ },
+ "S4210235929": {
+  "name": "Critical Studies in Teaching and Learning",
+  "type": "journal",
+  "publisher": "Academy of Science of South Africa",
+  "doaj": true
+ },
+ "S34558498": {
+  "name": "International Journal of Teaching and Case Studies",
+  "type": "journal",
+  "publisher": "Inderscience Publishers",
+  "doaj": false
+ },
+ "S4210240049": {
+  "name": "Jurnal Akuntansi Keuangan dan Manajemen",
+  "type": "journal",
+  "publisher": "Goodwood Publishing",
+  "doaj": false
+ },
+ "S4386622176": {
+  "name": "JOURNAL OF HUMANITIES SOCIAL SCIENCES AND BUSINESS (JHSSB)",
+  "type": "journal",
+  "publisher": "PT. Transpublika Jaya Abadi",
+  "doaj": false
+ },
+ "S4404664785": {
+  "name": "Economía",
+  "type": "journal",
+  "publisher": "University of the Andes",
+  "doaj": false
+ },
+ "S120011570": {
+  "name": "Global Journal of Emerging Market Economies",
+  "type": "journal",
+  "publisher": "SAGE Publishing",
+  "doaj": false
+ },
+ "S4210190481": {
+  "name": "Insights into Regional Development",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S7407059464": {
+  "name": "Malete Journal of Accounting and Finance",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4404675162": {
+  "name": "Mikael: Kääntämisen ja tulkkauksen tutkimuksen aikakauslehti",
+  "type": "journal",
+  "publisher": "The Finnish Association of Translators and Interpreters",
+  "doaj": false
+ },
+ "S4210177983": {
+  "name": "Journal of Artificial Intelligence and Technology",
+  "type": "journal",
+  "publisher": "Intelligence Science and Technology Press Inc.",
+  "doaj": false
+ },
+ "S4210178894": {
+  "name": "Energy and Climate Change",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S4404661604": {
+  "name": "Social Science and Human Research Bulletin",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210181488": {
+  "name": "Eastern African Literary and Cultural Studies",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S5407056630": {
+  "name": "Journal of Language Literature & Social Affairs",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S5407053248": {
+  "name": "GUSAU Journal of Business Administration",
+  "type": "journal",
+  "publisher": "Federal University Gusau",
+  "doaj": false
+ },
+ "S4210172798": {
+  "name": "Oeconomica Jadertina",
+  "type": "journal",
+  "publisher": "University of Zadar",
+  "doaj": true
+ },
+ "S4210235081": {
+  "name": "Journal of Sociology: Bulletin of Yerevan University",
+  "type": "journal",
+  "publisher": "Yerevan State University",
+  "doaj": true
+ },
+ "S4387289275": {
+  "name": "Toplum Ekonomi ve Yönetim Dergisi",
+  "type": "journal",
+  "publisher": "Kütahya Dumlupınar Üniversitesi",
+  "doaj": false
+ },
+ "S7407153549": {
+  "name": "Perspectives",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210215246": {
+  "name": "Legal Issues in the Digital Age",
+  "type": "journal",
+  "publisher": "National Research University – Higher School of Economics",
+  "doaj": true
+ },
+ "S4210215354": {
+  "name": "Latin American Journal of European Studies",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4404674984": {
+  "name": "Demidov Law Journal",
+  "type": "journal",
+  "publisher": "Yaroslavl State University",
+  "doaj": false
+ },
+ "S4394736540": {
+  "name": "RMUTT GLOBAL BUSINESS ACCOUNTING AND FINANCE REVIEW",
+  "type": "journal",
+  "publisher": "Rajamangala University of Technology Thanyaburi",
+  "doaj": false
+ },
+ "S4306489656": {
+  "name": "Slovak University of Agriculture in Nitra, Slovakia eBooks",
+  "type": "ebook platform",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210221655": {
+  "name": "International Journal of Cryptocurrency Research",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210174957": {
+  "name": "OECD working papers on international investment",
+  "type": "journal",
+  "publisher": "Organization for Economic Cooperation and Development",
+  "doaj": false
+ },
+ "S5406961068": {
+  "name": "Nexus",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407065220": {
+  "name": "Journal of Integrated Science, Technology and Management",
+  "type": "journal",
+  "publisher": "The Echelon Scientific Press",
+  "doaj": false
+ },
+ "S4387282023": {
+  "name": "Journal of Economic Sciences",
+  "type": "journal",
+  "publisher": "Federal Urdu University",
+  "doaj": false
+ },
+ "S5407049428": {
+  "name": "مجلة مدارات الحكمة للعلوم الانسانية",
+  "type": "journal",
+  "publisher": "Al-Hikma University College",
+  "doaj": false
+ },
+ "S7407053715": {
+  "name": "Inspire Smart Systems Journal",
+  "type": "journal",
+  "publisher": "Inspire Academic Press Inc.",
+  "doaj": false
+ },
+ "S4306479414": {
+  "name": "Schwabe Verlag eBooks",
+  "type": "ebook platform",
+  "publisher": "Schwabe AG",
+  "doaj": false
+ },
+ "S4306401458": {
+  "name": "CBS Research Portal (Copenhagen Business School)",
+  "type": "repository",
+  "publisher": "Copenhagen Business School",
+  "doaj": false
+ },
+ "S2737427234": {
+  "name": "Science Advances",
+  "type": "journal",
+  "publisher": "American Association for the Advancement of Science",
+  "doaj": true
+ },
+ "S142279999": {
+  "name": "Progress in Neuro-Psychopharmacology and Biological Psychiatry",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S162826810": {
+  "name": "Journal of Professional Nursing",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S4377196585": {
+  "name": "Scholars Crossing (Liberty University)",
+  "type": "repository",
+  "publisher": "Liberty University",
+  "doaj": false
+ },
+ "S4210183893": {
+  "name": "Proceedings of the ACM on Human-Computer Interaction",
+  "type": "journal",
+  "publisher": "Association for Computing Machinery",
+  "doaj": false
+ },
+ "S70698675": {
+  "name": "Technovation",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S4210212248": {
+  "name": "International Journal of Latest Technology in Engineering Management & Applied Science",
+  "type": "journal",
+  "publisher": "RSIS International",
+  "doaj": false
+ },
+ "S2765065622": {
+  "name": "Annals of Global Health",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": true
+ },
+ "S4210231090": {
+  "name": "Economic Analysis",
+  "type": "journal",
+  "publisher": "West Ukrainian National University",
+  "doaj": false
+ },
+ "S4210184262": {
+  "name": "Small Wars and Insurgencies",
+  "type": "journal",
+  "publisher": "Routledge",
+  "doaj": false
+ },
+ "S53517189": {
+  "name": "Planning Practice and Research",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S5407047679": {
+  "name": "npj Heritage Science",
+  "type": "journal",
+  "publisher": "Springer Science+Business Media",
+  "doaj": false
+ },
+ "S2764670390": {
+  "name": "Journal of Entrepreneurship and Sustainability Issues",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4306400707": {
+  "name": "Indonesian Journal of Biotechnology (Universitas Gadjah Mada)",
+  "type": "repository",
+  "publisher": "Universitas Gadjah Mada",
+  "doaj": false
+ },
+ "S2738080829": {
+  "name": "Journal of Wireless Mobile Networks, Ubiquitous Computing, and Dependable Applications",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S15510884": {
+  "name": "Journal of Applied Sport Psychology",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S4210240617": {
+  "name": "Scientific Research and Development Economics",
+  "type": "journal",
+  "publisher": "Infra-M Academic Publishing House",
+  "doaj": false
+ },
+ "S196718495": {
+  "name": "King's Law Journal",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S4210217880": {
+  "name": "Future Transportation",
+  "type": "journal",
+  "publisher": "Multidisciplinary Digital Publishing Institute",
+  "doaj": true
+ },
+ "S63980162": {
+  "name": "Law and Financial Markets Review",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S2764546608": {
+  "name": "Psychology in society",
+  "type": "journal",
+  "publisher": "Academy of Science of South Africa",
+  "doaj": true
+ },
+ "S2170549": {
+  "name": "Policy & Internet",
+  "type": "journal",
+  "publisher": "Wiley",
+  "doaj": false
+ },
+ "S4306505609": {
+  "name": "Canadian Journal for New Scholars in Education/ Revue canadienne des jeunes chercheures et chercheurs en éducation",
+  "type": "journal",
+  "publisher": "Canadian Society for the Study of Education",
+  "doaj": true
+ },
+ "S4306489379": {
+  "name": "Radboud University Press eBooks",
+  "type": "ebook platform",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210185065": {
+  "name": "Journal of Social Research Development",
+  "type": "journal",
+  "publisher": "Asian Research Development (PVT) Limited",
+  "doaj": false
+ },
+ "S4404675685": {
+  "name": "Європейський правничий часопис",
+  "type": "journal",
+  "publisher": "European University",
+  "doaj": false
+ },
+ "S4394906746": {
+  "name": "INTERNATIONAL JOURNAL OF INNOVATIONS & RESEARCH ANALYSIS",
+  "type": "journal",
+  "publisher": "Inspira",
+  "doaj": false
+ },
+ "S4210230444": {
+  "name": "Review of Nationalities",
+  "type": "journal",
+  "publisher": "De Gruyter Open",
+  "doaj": false
+ },
+ "S4210233523": {
+  "name": "Open Access Indonesia Journal of Social Sciences",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210205797": {
+  "name": "Notas Económicas",
+  "type": "journal",
+  "publisher": "Coimbra University Press",
+  "doaj": true
+ },
+ "S4210205370": {
+  "name": "Economics World",
+  "type": "journal",
+  "publisher": "David Publishing Company",
+  "doaj": false
+ },
+ "S4210186825": {
+  "name": "Advances in Environmental and Engineering Research",
+  "type": "journal",
+  "publisher": "LIDSEN Publishing Inc. (United States)",
+  "doaj": false
+ },
+ "S4387282441": {
+  "name": "npj Ocean Sustainability",
+  "type": "journal",
+  "publisher": "Springer Science+Business Media",
+  "doaj": true
+ },
+ "S4210210976": {
+  "name": "Revue d'histoire contemporaine de l'Afrique",
+  "type": "journal",
+  "publisher": "University of Geneva",
+  "doaj": false
+ },
+ "S2764610410": {
+  "name": "Journal of Asian Business Strategy",
+  "type": "journal",
+  "publisher": "Conscientia Beam",
+  "doaj": false
+ },
+ "S4210223379": {
+  "name": "Malala",
+  "type": "journal",
+  "publisher": "University of São Paulo",
+  "doaj": true
+ },
+ "S7407051543": {
+  "name": "German Institute for International and Security Affairs",
+  "type": "repository",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4390297045": {
+  "name": "RMUTT Global Business and Economics Review",
+  "type": "journal",
+  "publisher": "Rajamangala University of Technology Thanyaburi",
+  "doaj": false
+ },
+ "S4404664076": {
+  "name": "Carnets de recherches de l'océan Indien",
+  "type": "journal",
+  "publisher": "Presses Universitaires Indianocéaniques",
+  "doaj": false
+ },
+ "S4210222471": {
+  "name": "Commoning Ethnography",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S5407045539": {
+  "name": "Digital Theory, Culture & Society",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407068400": {
+  "name": "Journal of Vongchavalitkul University (Humanities and Social Sciences)",
+  "type": "journal",
+  "publisher": "Vongchavalitkul University",
+  "doaj": false
+ },
+ "S7407078343": {
+  "name": "Marronnages: les questions raciales au crible des sciences sociales",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4404664661": {
+  "name": "The African journal of monitoring and evaluation",
+  "type": "journal",
+  "publisher": "The Regional Center for Project Management and Evaluation Training",
+  "doaj": false
+ },
+ "S7407121800": {
+  "name": "Journal of Economics and Financial Affairs",
+  "type": "journal",
+  "publisher": "SPIDER Publishing",
+  "doaj": false
+ },
+ "S7407161734": {
+  "name": "Revue française de management d’économie et de gestion",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407161628": {
+  "name": "International Journal of African Issues",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407161647": {
+  "name": "Accounting and Finance Research Letters",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407053062": {
+  "name": "Open Collections",
+  "type": "repository",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407064432": {
+  "name": "DalSpace (Dalhousie University)",
+  "type": "repository",
+  "publisher": "Dalhousie University",
+  "doaj": false
+ },
+ "S4306464022": {
+  "name": "transcript Verlag eBooks",
+  "type": "ebook platform",
+  "publisher": "Transcript Verlag",
+  "doaj": false
+ },
+ "S171311646": {
+  "name": "Diabetes Research and Clinical Practice",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S64594800": {
+  "name": "International Review of Education",
+  "type": "journal",
+  "publisher": "Springer Science+Business Media",
+  "doaj": false
+ },
+ "S162196882": {
+  "name": "Studies in Higher Education",
+  "type": "journal",
+  "publisher": "Routledge",
+  "doaj": false
+ },
+ "S4306402654": {
+  "name": "BCU Open Access Repository (Birmingham City University)",
+  "type": "repository",
+  "publisher": "Birmingham City University",
+  "doaj": false
+ },
+ "S22933603": {
+  "name": "African Journal of Reproductive Health",
+  "type": "journal",
+  "publisher": "African Journals OnLine",
+  "doaj": false
+ },
+ "S7407061174": {
+  "name": "Mouvements et Enjeux Sociaux",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4210188286": {
+  "name": "EPRA International Journal of Research & Development (IJRD)",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210212843": {
+  "name": "Cognizance Journal of Multidisciplinary Studies",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S92695244": {
+  "name": "Andamios",
+  "type": "journal",
+  "publisher": "Universidad Autónoma de la Ciudad de México",
+  "doaj": false
+ },
+ "S4210209825": {
+  "name": "Revista Brasileira de Políticas Públicas",
+  "type": "journal",
+  "publisher": "Centro Universitário de Brasília",
+  "doaj": false
+ },
+ "S4393917424": {
+  "name": "Linhas",
+  "type": "journal",
+  "publisher": "Universidade do Estado de Santa Catarina",
+  "doaj": true
+ },
+ "S4210200106": {
+  "name": "Quaderns de Psicologia",
+  "type": "journal",
+  "publisher": "Autonomous University of Barcelona",
+  "doaj": true
+ },
+ "S2494413385": {
+  "name": "ECONOMIC COMPUTATION AND ECONOMIC CYBERNETICS STUDIES AND RESEARCH",
+  "type": "journal",
+  "publisher": "Bucharest Academy of Economic Studies",
+  "doaj": false
+ },
+ "S4210191687": {
+  "name": "Diversidade e Educação",
+  "type": "journal",
+  "publisher": "Federal University of Rio Grande",
+  "doaj": true
+ },
+ "S104354167": {
+  "name": "Acta Oeconomica",
+  "type": "journal",
+  "publisher": "Akadémiai Kiadó",
+  "doaj": false
+ },
+ "S4210190526": {
+  "name": "Kínesis - Revista de Estudos dos Pós-Graduandos em Filosofia",
+  "type": "journal",
+  "publisher": "Unesp de Marília",
+  "doaj": true
+ },
+ "S4210214909": {
+  "name": "Prague Economic Papers",
+  "type": "journal",
+  "publisher": "Prague University of Economics and Business",
+  "doaj": false
+ },
+ "S4210230111": {
+  "name": "Estudos Universitários",
+  "type": "journal",
+  "publisher": "Federal University of Pernambuco",
+  "doaj": false
+ },
+ "S7407066089": {
+  "name": "Anais do ENAPHEM - Encontro Nacional de Pesquisa em História da Educação Matemática",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S7407062953": {
+  "name": "JALINGO JOURNAL OF SOCIAL AND MANAGEMENT SCIENCES",
+  "type": "journal",
+  "publisher": "Taraba State University",
+  "doaj": false
+ },
+ "S2739208781": {
+  "name": "H-Industria",
+  "type": "journal",
+  "publisher": "University of Buenos Aires",
+  "doaj": true
+ },
+ "S4210211023": {
+  "name": "Oikos: Família e Sociedade em Debate",
+  "type": "journal",
+  "publisher": "Federal University of Viçosa",
+  "doaj": false
+ },
+ "S4210198021": {
+  "name": "Alceu",
+  "type": "journal",
+  "publisher": "Pontifical Catholic University of Rio de Janeiro",
+  "doaj": true
+ },
+ "S4210216987": {
+  "name": "Urban, Planning and Transport Research",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": true
+ },
+ "S4210178452": {
+  "name": "Horizontes - Revista de Educação",
+  "type": "journal",
+  "publisher": "Federal University of Grande Dourados",
+  "doaj": true
+ },
+ "S4210181546": {
+  "name": "Médiations et médiatisations",
+  "type": "journal",
+  "publisher": "Université TÉLUQ",
+  "doaj": true
+ },
+ "S7407062920": {
+  "name": "AFRICA HABITAT REVIEW",
+  "type": "journal",
+  "publisher": "University of Nairobi",
+  "doaj": false
+ },
+ "S4387997696": {
+  "name": "African e-Journal of Ancient Sciences SUNU XALAAT",
+  "type": "journal",
+  "publisher": "Université Cheikh Anta Diop",
+  "doaj": false
+ },
+ "S4387281963": {
+  "name": "Revue Internationale des Économistes de Langue Française",
+  "type": "journal",
+  "publisher": "Poznań University of Economics and Business",
+  "doaj": true
+ },
+ "S4210224386": {
+  "name": "Збірник наукових праць Державного податкового університету",
+  "type": "journal",
+  "publisher": "University of the State Fiscal Service of Ukraine",
+  "doaj": false
+ },
+ "S2737571407": {
+  "name": "Revista Direito e Liberdade",
+  "type": "journal",
+  "publisher": "Escola da Magistratura do Rio Grande do Norte",
+  "doaj": false
+ },
+ "S4210230874": {
+  "name": "Ícone",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4393919063": {
+  "name": "Revista da Defensoria Pública do Distrito Federal",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S7407057250": {
+  "name": "Heterotopías",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4210172016": {
+  "name": "Hipertextos",
+  "type": "journal",
+  "publisher": "National University of La Plata",
+  "doaj": true
+ },
+ "S7407075980": {
+  "name": "Con-Textos Revista del Consejo Profesional de Trabajo Social CABA",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4404674844": {
+  "name": "Cuadernos de Sociología",
+  "type": "journal",
+  "publisher": "Universidad Nacional de Asunción",
+  "doaj": false
+ },
+ "S7407065716": {
+  "name": "South American Research Journal",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S5406978450": {
+  "name": "Langkit: Journal of Social Sciences and Humanities",
+  "type": "journal",
+  "publisher": "Mindanao State University – Iligan Institute of Technology",
+  "doaj": false
+ },
+ "S7407076194": {
+  "name": "Journal of Contemporary Macroeconomic Issues",
+  "type": "journal",
+  "publisher": "International Collaboration for Research and Publications",
+  "doaj": false
+ },
+ "S4404668921": {
+  "name": "Journal of the Digital Humanities Association of Southern Africa",
+  "type": "journal",
+  "publisher": "Zoological Society of Southern Africa",
+  "doaj": true
+ },
+ "S4387280105": {
+  "name": "Ikara Revista de Geografías iberoamericanas",
+  "type": "journal",
+  "publisher": "University of Castile-La Mancha",
+  "doaj": false
+ },
+ "S5406999753": {
+  "name": "Science And Innovation",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S5407046269": {
+  "name": "The Gender Truth Journal",
+  "type": "journal",
+  "publisher": "Afe Babalola University",
+  "doaj": true
+ },
+ "S5407047676": {
+  "name": "Journal of Sustainable Business",
+  "type": "journal",
+  "publisher": "BioMed Central",
+  "doaj": false
+ },
+ "S7407058913": {
+  "name": "Journal of Public Health Policy and Society",
+  "type": "journal",
+  "publisher": "IPS Intelligentsia Publishing Services",
+  "doaj": false
+ },
+ "S7407162626": {
+  "name": "Journal of Indigenous and Shamanic Studies (JISS)",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4377196266": {
+  "name": "elib (German Aerospace Center)",
+  "type": "repository",
+  "publisher": "Deutsches Zentrum für Luft- und Raumfahrt e. V. (DLR)",
+  "doaj": false
+ },
+ "S815301": {
+  "name": "Renewable Energy",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S104261359": {
+  "name": "Aquaculture",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S4377196123": {
+  "name": "Scientific periodicals of Ukraine",
+  "type": "repository",
+  "publisher": "",
+  "doaj": false
+ },
+ "S129922104": {
+  "name": "International Journal of Sustainability in Higher Education",
+  "type": "journal",
+  "publisher": "Emerald Publishing Limited",
+  "doaj": false
+ },
+ "S4210171442": {
+  "name": "Belügyi Szemle",
+  "type": "journal",
+  "publisher": "",
+  "doaj": true
+ },
+ "S4210224510": {
+  "name": "Gates Open Research",
+  "type": "journal",
+  "publisher": "Bill & Melinda Gates Foundation",
+  "doaj": true
+ },
+ "S2764388848": {
+  "name": "Ecosystem Services",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S70424273": {
+  "name": "Geography Compass",
+  "type": "journal",
+  "publisher": "Wiley",
+  "doaj": false
+ },
+ "S4210201106": {
+  "name": "State and regions. Series: Economics and Business",
+  "type": "journal",
+  "publisher": "Publishing House Helvetica",
+  "doaj": false
+ },
+ "S4210213901": {
+  "name": "Boletim de Geografia",
+  "type": "journal",
+  "publisher": "Universidade Estadual de Maringá",
+  "doaj": true
+ },
+ "S2765013392": {
+  "name": "Journal of Research Administration",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210205751": {
+  "name": "Finanse i Prawo Finansowe",
+  "type": "journal",
+  "publisher": "University of Lodz Press",
+  "doaj": true
+ },
+ "S4306530871": {
+  "name": "Status Quaestionis",
+  "type": "journal",
+  "publisher": "Sapienza University of Rome",
+  "doaj": false
+ },
+ "S2736788736": {
+  "name": "Revista de Estudios Internacionales Mediterráneos",
+  "type": "journal",
+  "publisher": "Autonomous University of Madrid",
+  "doaj": true
+ },
+ "S4210239827": {
+  "name": "Quarterly Review",
+  "type": "journal",
+  "publisher": "",
+  "doaj": false
+ },
+ "S2764654660": {
+  "name": "Economic History of Developing Regions",
+  "type": "journal",
+  "publisher": "Taylor & Francis",
+  "doaj": false
+ },
+ "S7407067232": {
+  "name": "Asia Pacific Journal of Business Economics and Technology",
+  "type": "journal",
+  "publisher": "Cita Konsultindo CV. Cita Utilitas Utama",
+  "doaj": false
+ },
+ "S4210220016": {
+  "name": "Polish Review of International and European Law",
+  "type": "journal",
+  "publisher": "Cardinal Stefan Wyszynski University in Warsaw",
+  "doaj": true
+ },
+ "S4387281870": {
+  "name": "Management Science Research Journal",
+  "type": "journal",
+  "publisher": "PT Larva Wijaya Penerbit",
+  "doaj": false
+ },
+ "S4210193175": {
+  "name": "Knowledge and Performance Management",
+  "type": "journal",
+  "publisher": "Business Perspectives",
+  "doaj": true
+ },
+ "S4210209788": {
+  "name": "International Journal of Islamic Business and Economics (IJIBEC)",
+  "type": "journal",
+  "publisher": "Sekolah Tinggi Agama Islam Negeri (STAIN) Pekalongan",
+  "doaj": true
+ },
+ "S7407064520": {
+  "name": "Journal of Contemporary Research in the Built Environment",
+  "type": "journal",
+  "publisher": "Department of Building, Faculty of Environmental Studies, University of Uyo",
+  "doaj": false
+ },
+ "S5407054110": {
+  "name": "مجلة صدى الجامعة للعلوم المالية والإدارية",
+  "type": "journal",
+  "publisher": "Libya Open University",
+  "doaj": false
+ },
+ "S7407078103": {
+  "name": "Dialog Legal: Jurnal Syariah, Jurisprudensi dan Tata Negara",
+  "type": "journal",
+  "publisher": "Sekolah Tinggi Ilmu Syariah wal Aqidah Ash-Shofa Manonjaya Tasikmalaya",
+  "doaj": false
+ },
+ "S4390648404": {
+  "name": "Kalika Journal of Multidisciplinary Research",
+  "type": "journal",
+  "publisher": "Tribhuvan University",
+  "doaj": false
+ },
+ "S5407054881": {
+  "name": "Open Journal of Stewardship Economics & Ethical Innovation",
+  "type": "journal",
+  "publisher": "Open Christian University",
+  "doaj": false
+ },
+ "S4306401293": {
+  "name": "Dialnet (Universidad de la Rioja)",
+  "type": "repository",
+  "publisher": "Universidad de La Rioja",
+  "doaj": false
+ },
+ "S4306463045": {
+  "name": "Columbia University Press eBooks",
+  "type": "ebook platform",
+  "publisher": "Columbia University Press",
+  "doaj": false
+ },
+ "S4306401540": {
+  "name": "Digital Access to Scholarship at Harvard (DASH) (Harvard University)",
+  "type": "repository",
+  "publisher": "Harvard University",
+  "doaj": false
+ },
+ "S4306463760": {
+  "name": "Pluto Press eBooks",
+  "type": "ebook platform",
+  "publisher": "Pluto Press",
+  "doaj": false
+ },
+ "S6711363": {
+  "name": "Journal of Monetary Economics",
+  "type": "journal",
+  "publisher": "Elsevier BV",
+  "doaj": false
+ },
+ "S59607649": {
+  "name": "Latin American Research Review",
+  "type": "journal",
+  "publisher": "Cambridge University Press",
+  "doaj": true
+ },
+ "S21304105": {
+  "name": "Comparative Studies in Society and History",
+  "type": "journal",
+  "publisher": "Cambridge University Press",
+  "doaj": false
+ },
+ "S4306419818": {
+  "name": "International Conference on Service Systems and Service Management",
+  "type": "conference",
+  "publisher": "Institute of Electrical and Electronics Engineers",
+  "doaj": false
+ },
+ "S2898153572": {
+  "name": "Problemas del Desarrollo Revista Latinoamericana de Economía",
+  "type": "journal",
+  "publisher": "National Autonomous University of Mexico",
+  "doaj": true
+ },
+ "S208038180": {
+  "name": "Qualitative Inquiry",
+  "type": "journal",
+  "publisher": "SAGE Publishing",
+  "doaj": false
+ },
+ "S175963831": {
+  "name": "El Trimestre Económico",
+  "type": "journal",
+  "publisher": "Fondo de Cultura Económica",
+  "doaj": true
+ },
+ "S149486094": {
+  "name": "Australian Economic Review",
+  "type": "journal",
+  "publisher": "Wiley",
+  "doaj": false
+ },
+ "S192729060": {
+  "name": "Historical social research",
+  "type": "journal",
+  "publisher": "GESIS – Leibniz Institute for the Social Sciences",
+  "doaj": false
+ },
+ "S96897161": {
+  "name": "European Journal of Sociology",
+  "type": "journal",
+  "publisher": "Cambridge University Press",
+  "doaj": false
+ },
+ "S1034174532": {
+  "name": "Desarrollo Económico",
+  "type": "journal",
+  "publisher": "Institute of Economic and Social Development",
+  "doaj": true
+ },
+ "S107749620": {
+  "name": "Daedalus",
+  "type": "journal",
+  "publisher": "American Academy of Arts and Sciences",
+  "doaj": false
+ },
+ "S165087003": {
+  "name": "Journal of the European Economic Association",
+  "type": "journal",
+  "publisher": "Oxford University Press",
+  "doaj": false
+ },
+ "S4306463633": {
+  "name": "Monthly Review Press eBooks",
+  "type": "ebook platform",
+  "publisher": "",
+  "doaj": false
+ },
+ "S66394278": {
+  "name": "German Politics",
+  "type": "journal",
+  "publisher": "Routledge",
+  "doaj": false
+ },
+ "S4210237825": {
+  "name": "International Journal of Ethics and Systems",
+  "type": "journal",
+  "publisher": "Emerald Publishing Limited",
+  "doaj": false
+ },
+ "S2738869887": {
+  "name": "Trabalho, Educação e Saúde",
+  "type": "journal",
+  "publisher": "Fundação Oswaldo Cruz, Escola Politécnica de Saúde Joaquim Venâncio",
+  "doaj": false
+ },
+ "S4210197105": {
+  "name": "Relaciones Internacionales",
+  "type": "journal",
+  "publisher": "National University of La Plata",
+  "doaj": true
+ },
+ "S2764349462": {
+  "name": "Alexandria: The Journal of National and International Library and Information Issues",
+  "type": "journal",
+  "publisher": "SAGE Publishing",
+  "doaj": false
+ },
+ "S190942573": {
+  "name": "Mobilization: An International Quarterly",
+  "type": "journal",
+  "publisher": "San Diego State University",
+  "doaj": false
+ },
+ "S4306470823": {
+  "name": "Fondo de Cultura Económica eBooks",
+  "type": "ebook platform",
+  "publisher": "Fondo de Cultura Económica",
+  "doaj": false
+ },
+ "S170166683": {
+  "name": "American Economic Journal: Macroeconomics",
+  "type": "journal",
+  "publisher": "American Economic Association",
+  "doaj": false
+ },
+ "S13669392": {
+  "name": "German Economic Review",
+  "type": "journal",
+  "publisher": "De Gruyter",
+  "doaj": false
+ },
+ "S4377196692": {
+  "name": "Scholarship - GEORGETOWN LAW (Georgetown University)",
+  "type": "repository",
+  "publisher": "Georgetown University",
+  "doaj": false
+ },
+ "S4210185530": {
+  "name": "Sosiologisk tidsskrift",
+  "type": "journal",
+  "publisher": "Scandinavian University Press/Universitetsforlaget",
+  "doaj": false
+ },
+ "S2735206538": {
+  "name": "The Journal of Legal Analysis",
+  "type": "journal",
+  "publisher": "Oxford University Press",
+  "doaj": true
+ },
+ "S2734559656": {
+  "name": "Journal of Financial Regulation",
+  "type": "journal",
+  "publisher": "Oxford University Press",
+  "doaj": false
+ },
+ "S19514790": {
+  "name": "Journal of Restructuring Finance",
+  "type": "journal",
+  "publisher": "World Scientific",
+  "doaj": false
+ },
+ "S4306469247": {
+  "name": "Ediciones Era eBooks",
+  "type": "ebook platform",
+  "publisher": "",
+  "doaj": false
+ },
+ "S4210220049": {
+  "name": "Handbook of media economics",
+  "type": "book series",
+  "publisher": "Elsevier BV",
+  "doaj": false
  }
 }

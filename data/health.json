@@ -1,18 +1,18 @@
 {
- "week": "2026-W51",
- "run_at": "2026-12-14T22:35:32",
+ "week": "2026-W52",
+ "run_at": "2026-12-21T13:00:34",
  "sources": [
   {
    "source": "OpenAlex — keyword queries",
    "ok": true,
-   "count": 1682,
+   "count": 1686,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — watched journals",
    "ok": true,
-   "count": 89,
+   "count": 67,
    "note": "",
    "fail_streak": 0
   },
@@ -32,17 +32,17 @@
   },
   {
    "source": "GDELT global news search",
-   "ok": false,
-   "count": 2,
-   "note": "daily cache was empty, queried GDELT live; stopped after 3 refusals; 4 queries skipped; (\"stock exchange\" OR \"securities exchang… → 429 Client Error: Too Many Requests for url: https://api.gdeltprojec",
-   "fail_streak": 1
+   "ok": true,
+   "count": 4,
+   "note": "from daily collector (8 day(s)); 2026-12-13: stopped after 3 refusals; 5 queries skipped; (\"financial cen; 2026-12-14: stopped after 3 refusals; 5 queries skipped; (\"financial cen",
+   "fail_streak": 0
   },
   {
    "source": "GDELT — Bloomberg",
    "ok": false,
    "count": 0,
    "note": "daily cache was empty, queried GDELT live; (Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya",
-   "fail_streak": 12
+   "fail_streak": 13
   },
   {
    "source": "Bloomberg alerts & newsletters",
@@ -54,7 +54,7 @@
   {
    "source": "Google Alerts (email)",
    "ok": true,
-   "count": 1925,
+   "count": 1863,
    "note": "",
    "fail_streak": 0
   },
@@ -75,7 +75,7 @@
   {
    "source": "Mint — Economy",
    "ok": true,
-   "count": 29,
+   "count": 35,
    "note": "",
    "fail_streak": 0
   },
@@ -110,28 +110,28 @@
   {
    "source": "World Bank Documents & Reports",
    "ok": true,
-   "count": 340,
+   "count": 349,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — reports",
    "ok": true,
-   "count": 1039,
+   "count": 1046,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — IFI working-paper series",
    "ok": true,
-   "count": 30,
+   "count": 40,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — watched institutions",
    "ok": true,
-   "count": 15,
+   "count": 18,
    "note": "",
    "fail_streak": 0
   },
@@ -140,19 +140,19 @@
    "ok": false,
    "count": 0,
    "note": "no matching links: the page may need JavaScript or the pattern is wrong",
-   "fail_streak": 2
+   "fail_streak": 3
   },
   {
    "source": "BCEAO publications",
    "ok": true,
-   "count": 2,
+   "count": 10,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "AMMC (Maroc)",
    "ok": true,
-   "count": 11,
+   "count": 6,
    "note": "",
    "fail_streak": 0
   },
@@ -165,36 +165,36 @@
   },
   {
    "source": "FSC Mauritius communiqués",
-   "ok": false,
+   "ok": true,
    "count": 0,
-   "note": "no matching links: the page may need JavaScript or the pattern is wrong",
-   "fail_streak": 1
+   "note": "",
+   "fail_streak": 0
   },
   {
    "source": "RBI press releases",
    "ok": true,
-   "count": 49,
+   "count": 37,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "BIS — FSI publications",
    "ok": true,
-   "count": 3,
+   "count": 7,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "BIS — central bank speeches",
    "ok": true,
-   "count": 27,
+   "count": 28,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "Bretton Woods Project",
    "ok": true,
-   "count": 1,
+   "count": 10,
    "note": "",
    "fail_streak": 0
   },
@@ -203,19 +203,19 @@
    "ok": false,
    "count": 0,
    "note": "403 Client Error: Forbidden for url: https://www.eurodad.org/news?format=rss",
-   "fail_streak": 6
+   "fail_streak": 7
   },
   {
    "source": "Debt Justice",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OMFIF",
    "ok": true,
-   "count": 7,
+   "count": 8,
    "note": "",
    "fail_streak": 0
   },
@@ -229,7 +229,7 @@
   {
    "source": "Boston University GDP Center",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
@@ -250,7 +250,7 @@
   {
    "source": "Developing Economics",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "note": "",
    "fail_streak": 0
   },
@@ -264,25 +264,25 @@
   {
    "source": "LSE Africa at LSE",
    "ok": true,
-   "count": 4,
+   "count": 2,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex citation trail",
    "ok": true,
-   "count": 32,
+   "count": 78,
    "note": "",
    "fail_streak": 0
   }
  ],
  "stats": {
-  "harvested": 5514,
-  "dropped_outlet": 2,
-  "duplicates_removed": 1465,
-  "repeats_removed": 1499,
-  "dropped_venue": 5,
-  "passed": 1547,
+  "harvested": 5472,
+  "dropped_outlet": 3,
+  "duplicates_removed": 1402,
+  "repeats_removed": 1806,
+  "dropped_venue": 18,
+  "passed": 1284,
   "tagged": true
  }
 }
