@@ -1,0 +1,30 @@
+{
+ "GDELT global news search": {
+  "items": [
+   {
+    "id": "1eb7b2365f",
+    "section": "news",
+    "title": "Drum - Tidbit - Post Courier",
+    "url": "https://www.postcourier.com.pg/drum21-12-26",
+    "doi": "",
+    "source": "postcourier.com.pg",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-20",
+    "summary": "",
+    "origin": "gdelt:(\"stock exchange\" OR \"securities exchange\" OR bourse OR \"cap",
+    "scholarly": false,
+    "filter": true,
+    "language": "English",
+    "source_country": "Papua New Guinea"
+   }
+  ],
+  "note": "stopped after 3 refusals; 4 queries skipped; (\"financial centre\" OR \"financial center… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22financial+",
+  "ok": false
+ },
+ "GDELT — Bloomberg": {
+  "items": [],
+  "note": "(Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya+OR+Nigeria+OR+%22South+Africa%22+OR+Morocc",
+  "ok": false
+ }
+}
