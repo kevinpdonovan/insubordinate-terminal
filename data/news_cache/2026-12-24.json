@@ -1,0 +1,12 @@
+{
+ "GDELT global news search": {
+  "items": [],
+  "note": "stopped after 3 refusals; 5 queries skipped; (\"financial centre\" OR \"financial center… → HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=30); (\"stock exchange",
+  "ok": false
+ },
+ "GDELT — Bloomberg": {
+  "items": [],
+  "note": "",
+  "ok": true
+ }
+}
