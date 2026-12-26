@@ -1,0 +1,30 @@
+{
+ "GDELT global news search": {
+  "items": [
+   {
+    "id": "24383725f4",
+    "section": "news",
+    "title": "CRC Credit Bureau Gets 2 ISO Certifications On Data Security , Business Continuity",
+    "url": "https://leadership.ng/crc-credit-bureau-gets-2-iso-certifications-on-data-security-business-continuity",
+    "doi": "",
+    "source": "leadership.ng",
+    "venue": "",
+    "authors": [],
+    "date": "2026-12-25",
+    "summary": "",
+    "origin": "gdelt:(\"financial centre\" OR \"financial center\" OR \"financial hub\"",
+    "scholarly": false,
+    "filter": true,
+    "language": "English",
+    "source_country": "Nigeria"
+   }
+  ],
+  "note": "stopped after 3 refusals; 4 queries skipped; (\"stock exchange\" OR \"securities exchang… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28%22stock+exch",
+  "ok": false
+ },
+ "GDELT — Bloomberg": {
+  "items": [],
+  "note": "(Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya+OR+Nigeria+OR+%22South+Africa%22+OR+Morocc",
+  "ok": false
+ }
+}
