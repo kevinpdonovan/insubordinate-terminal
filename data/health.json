@@ -1,25 +1,25 @@
 {
- "week": "2026-W52",
- "run_at": "2026-12-21T13:00:34",
+ "week": "2026-W53",
+ "run_at": "2026-12-28T14:16:20",
  "sources": [
   {
    "source": "OpenAlex — keyword queries",
    "ok": true,
-   "count": 1686,
+   "count": 1682,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — watched journals",
    "ok": true,
-   "count": 67,
+   "count": 59,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — watched authors",
    "ok": true,
-   "count": 5,
+   "count": 2,
    "note": "",
    "fail_streak": 0
   },
@@ -33,8 +33,8 @@
   {
    "source": "GDELT global news search",
    "ok": true,
-   "count": 4,
-   "note": "from daily collector (8 day(s)); 2026-12-13: stopped after 3 refusals; 5 queries skipped; (\"financial cen; 2026-12-14: stopped after 3 refusals; 5 queries skipped; (\"financial cen",
+   "count": 13,
+   "note": "from daily collector (9 day(s)); 2026-12-20: stopped after 3 refusals; 5 queries skipped; (\"financial cen; 2026-12-21: stopped after 3 refusals; 4 queries skipped; (\"financial cen",
    "fail_streak": 0
   },
   {
@@ -42,7 +42,7 @@
    "ok": false,
    "count": 0,
    "note": "daily cache was empty, queried GDELT live; (Africa OR Kenya OR Nigeria OR \"South Af… → 429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%28Africa+OR+Kenya",
-   "fail_streak": 13
+   "fail_streak": 14
   },
   {
    "source": "Bloomberg alerts & newsletters",
@@ -54,7 +54,7 @@
   {
    "source": "Google Alerts (email)",
    "ok": true,
-   "count": 1863,
+   "count": 1478,
    "note": "",
    "fail_streak": 0
   },
@@ -75,7 +75,7 @@
   {
    "source": "Mint — Economy",
    "ok": true,
-   "count": 35,
+   "count": 31,
    "note": "",
    "fail_streak": 0
   },
@@ -110,28 +110,28 @@
   {
    "source": "World Bank Documents & Reports",
    "ok": true,
-   "count": 349,
+   "count": 356,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — reports",
    "ok": true,
-   "count": 1046,
+   "count": 1042,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — IFI working-paper series",
    "ok": true,
-   "count": 40,
+   "count": 48,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex — watched institutions",
    "ok": true,
-   "count": 18,
+   "count": 15,
    "note": "",
    "fail_streak": 0
   },
@@ -140,19 +140,19 @@
    "ok": false,
    "count": 0,
    "note": "no matching links: the page may need JavaScript or the pattern is wrong",
-   "fail_streak": 3
+   "fail_streak": 4
   },
   {
    "source": "BCEAO publications",
    "ok": true,
-   "count": 10,
+   "count": 8,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "AMMC (Maroc)",
    "ok": true,
-   "count": 6,
+   "count": 9,
    "note": "",
    "fail_streak": 0
   },
@@ -173,28 +173,28 @@
   {
    "source": "RBI press releases",
    "ok": true,
-   "count": 37,
+   "count": 40,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "BIS — FSI publications",
    "ok": true,
-   "count": 7,
+   "count": 1,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "BIS — central bank speeches",
    "ok": true,
-   "count": 28,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "Bretton Woods Project",
    "ok": true,
-   "count": 10,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
@@ -203,19 +203,19 @@
    "ok": false,
    "count": 0,
    "note": "403 Client Error: Forbidden for url: https://www.eurodad.org/news?format=rss",
-   "fail_streak": 7
+   "fail_streak": 8
   },
   {
    "source": "Debt Justice",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OMFIF",
    "ok": true,
-   "count": 8,
+   "count": 4,
    "note": "",
    "fail_streak": 0
   },
@@ -236,53 +236,53 @@
   {
    "source": "AfronomicsLaw",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "Phenomenal World",
    "ok": true,
-   "count": 1,
+   "count": 2,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "Developing Economics",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "ROAPE blog",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "LSE Africa at LSE",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "note": "",
    "fail_streak": 0
   },
   {
    "source": "OpenAlex citation trail",
    "ok": true,
-   "count": 78,
+   "count": 64,
    "note": "",
    "fail_streak": 0
   }
  ],
  "stats": {
-  "harvested": 5472,
-  "dropped_outlet": 3,
-  "duplicates_removed": 1402,
-  "repeats_removed": 1806,
-  "dropped_venue": 18,
-  "passed": 1284,
+  "harvested": 5035,
+  "dropped_outlet": 12,
+  "duplicates_removed": 1279,
+  "repeats_removed": 1579,
+  "dropped_venue": 21,
+  "passed": 1159,
   "tagged": true
  }
 }
